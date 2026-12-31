@@ -1,0 +1,12 @@
+PASS  30 vertices, 59 edges, 118 darts, 27 faces, genus 2
+Lengths and counts {4: 24, 6: 1, 8: 2}
+z=0 col 1  visits=13  odd faces (0-based)=[0]
+z=0 row 1  visits=7  odd faces (0-based)=[2]
+z=0 row 2  visits=7  odd faces (0-based)=[0, 2, 22]
+z=0 row 3  visits=7  odd faces (0-based)=[22]
+z=1 col 1  visits=13  odd faces (0-based)=[0]
+z=1 row 1  visits=7  odd faces (0-based)=[2]
+z=1 row 2  visits=7  odd faces (0-based)=[0, 2, 22]
+z=1 row 3  visits=7  odd faces (0-based)=[22]
+PASS  sum(k-1)=4 > D*-M=2. Extension of the first inequality to C=2 fails.
+This example does not refute the separate numerical bound 6 or the genus formula.

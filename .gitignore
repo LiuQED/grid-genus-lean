@@ -1,0 +1,15 @@
+.lake/
+__pycache__/
+*.py[cod]
+*.olean
+*.olean.*
+*.ilean
+*.aux
+*.out
+paper/*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.env
+.env.*

@@ -1,0 +1,346 @@
+Compiler support GridGenus  GridGenus.Steps._unsafe_rec
+Compiler support GridGenus  GridGenus.samples._unsafe_rec
+Compiler support GridGenus  GridGenus.Trail._unsafe_rec
+Compiler support GridGenus  GridGenus.Linked._unsafe_rec
+Replay GridGenus  206
+Replay Geometry  31
+Replay Sums  21
+Replay Box  74
+Compiler support UpperBase  GridGenus.Upper.iterate._unsafe_rec
+Replay UpperBase  140
+Replay UpperLocal  51
+Replay UpperSquare  14
+Replay Upper  37
+Replay UpperCount  75
+Compiler support Orbits  GridGenus.walk._unsafe_rec
+Replay Orbits  68
+Replay LongFaces  27
+Replay Tags  89
+Replay Incidence  19
+Replay Planar  86
+Compiler support Local  GridGenus.FaceLocal.Path._unsafe_rec
+Replay Local  112
+Replay Parity  57
+Replay Formula  44
+Replay Relabel  61
+Replay Swap  55
+Replay VertexCycles  11
+Replay Activate  41
+Replay Forest  7
+Replay StripBase  37
+Replay BlockEdges  22
+Replay BlockTags  13
+Replay ThetaGap  32
+Replay ThetaTri  19
+Replay Theta  9
+Replay ThetaCount  8
+Replay StarJoin  18
+Replay BlockCost  5
+Replay Strips  64
+Replay FaceCycles  17
+Replay ThinBound  13
+Replay EulerParity  32
+Replay Multiplicity  18
+Replay Minimum  43
+Replay RotationSpec  16
+Replay ExactHits  56
+Replay GridTheorem  22
+Replay Attach  22
+Replay Return  37
+Replay Maps  28
+Replay Restrict  15
+Replay Ambient  41
+Replay TopoImports  0
+Replay OpenDisk  31
+Replay BoundaryStatement  2
+Replay Polar  34
+Replay Schoenflies.Plane  40
+Replay Schoenflies.Curve  30
+Replay PlaneCurve  8
+Replay Schoenflies.Graph.Walk  108
+Compiler support Schoenflies.PolyPath  Schoenflies.poly._unsafe_rec
+Replay Schoenflies.PolyPath  28
+Replay Schoenflies.Square  47
+Replay Schoenflies.UniformBound  2
+Replay JordanBatch01  435
+Replay Schoenflies.Bounded  11
+Replay Schoenflies.Concatenate  29
+Replay Schoenflies.Graph.Degree  64
+Replay Schoenflies.Direction  45
+Replay Schoenflies.Strip  178
+Replay Schoenflies.Topology  3
+Replay JordanBatch02  411
+Replay Schoenflies.Graph.Drawing  29
+Replay Schoenflies.SegmentCut  3
+Replay Schoenflies.SegmentOrder  16
+Replay Schoenflies.Subdivide  31
+Replay JordanBatch03  406
+Compiler support JordanBatch04  Schoenflies.IsArcList._unsafe_rec
+Replay JordanBatch04  484
+Compiler support JordanBatch05  Schoenflies.ClosedPolygon.chain._unsafe_rec
+Compiler support JordanBatch05  Schoenflies.ClosedPolygon.vlist._unsafe_rec
+Replay JordanBatch05  576
+Compiler support JordanBatch06  Graph.attachUnion._unsafe_rec
+Replay JordanBatch06  590
+Compiler support JordanBatch07  Schoenflies.pathPieces._unsafe_rec
+Replay JordanBatch07  366
+Replay JordanBatch08  427
+Replay JordanBatch09  414
+Compiler support JordanBatch10  Schoenflies.PrePolygon.chain._unsafe_rec
+Compiler support JordanBatch10  Schoenflies.PrePolygon.arcList._unsafe_rec
+Compiler support JordanBatch10  Graph.chainUnion._unsafe_rec
+Replay JordanBatch10  510
+Replay JordanBatch11  76
+Replay JordanBatch12  721
+Replay JordanBatch13  473
+Replay JordanBatch14  383
+Replay JordanBatch15  391
+Replay JordanBatch16  430
+Replay JordanBatch17  352
+Replay JordanBatch18  465
+Replay JordanBatch19  33
+Replay PublishedJordan  0
+Replay Schoenflies.JordanSchoenflies  0
+Replay PlaneExtension  1
+Replay YoungsCuts  44
+Replay YoungsEuler  12
+Replay YoungsForest  21
+Replay DualLeaf  30
+Replay Pattern  46
+Replay Links  30
+Replay Quilt  35
+Replay Wedge  26
+Replay FanHomeo  5
+Replay Atlas  49
+Replay Skeleton  39
+Replay Flag  79
+Replay Correspondence  37
+Replay Connected  13
+Replay CutArcs  10
+Replay SurfaceSpace  6
+Replay Orientation  39
+Replay ListMap  32
+Replay GridGraph  26
+Replay GridLines  49
+Replay CellCount  21
+Replay Unlabelled  43
+Replay TopologicalGenus  27
+Replay GeometricInput  34
+Replay Results  10
+Replay Local01  498
+Replay RootOrder  29
+Replay Local02  461
+Replay Local03  479
+Replay Local04  497
+Replay Local05  140
+Replay Relative01  377
+Replay Relative02  27
+Replay FullYoungs  11
+Replay EdgeIntervals  107
+Replay CollapseChains  63
+Replay GridRecovery  32
+Replay GridConjecture  51
+Replay MinimumEmbedding  8
+KERNEL REPLAY PASS  GridGenus.Top.MillichapSalinas.continuous_embedding
+KERNEL REPLAY PASS  GridGenus.Top.MillichapSalinas.sharp
+KERNEL REPLAY PASS  GridGenus.Top.MillichapSalinas.optimal
+KERNEL REPLAY PASS  GridGenus.Top.fullYoungs
+KERNEL REPLAY PASS  GridGenus.Top.Suppression.branch
+KERNEL REPLAY PASS  GridGenus.Top.Suppression.chain
+KERNEL REPLAY PASS  GridGenus.Top.Suppression.Chain.faces
+KERNEL REPLAY PASS  GridGenus.Top.Suppression.Chain.counts
+KERNEL REPLAY PASS  GridGenus.Top.Suppression.suppress_counts
+KERNEL REPLAY PASS  GridGenus.Top.Suppression.suppress_deficit
+KERNEL REPLAY PASS  GridGenus.Top.Suppression.restriction_le
+KERNEL REPLAY PASS  GridGenus.Top.Suppression.recover
+KERNEL REPLAY PASS  GridGenus.Top.Suppression.recover_embedding
+KERNEL REPLAY PASS  GridGenus.Top.grid_lower
+KERNEL REPLAY PASS  GridGenus.Top.grid_attained
+KERNEL REPLAY PASS  GridGenus.Top.grid_least
+KERNEL REPLAY PASS  GridGenus.Top.grid_minimum_cellular
+KERNEL REPLAY PASS  GridGenus.Top.grid_end_to_end
+KERNEL REPLAY PASS  GridGenus.Top.MillichapSalinas.evaluate
+KERNEL REPLAY PASS  GridGenus.Top.MillichapSalinas.least
+KERNEL REPLAY PASS  GridGenus.Top.MillichapSalinas.one_even
+KERNEL REPLAY PASS  GridGenus.Top.MillichapSalinas.two_even
+KERNEL REPLAY PASS  GridGenus.Top.MillichapSalinas.three_even
+KERNEL REPLAY PASS  GridGenus.Top.MillichapSalinas.conjecture_one
+KERNEL REPLAY PASS  GridGenus.Top.MillichapSalinas.axes
+KERNEL REPLAY PASS  GridGenus.Top.MillichapSalinas.all_orders
+KERNEL REPLAY PASS  Schoenflies.jordan_schoenflies_of_homeomorph
+KERNEL REPLAY PASS  GridGenus.Top.DiskStar.planeSchoenflies
+KERNEL REPLAY PASS  GridGenus.Top.insertLinear
+KERNEL REPLAY PASS  GridGenus.Top.insertRadial
+KERNEL REPLAY PASS  GridGenus.Top.relativeTriangulation
+KERNEL REPLAY PASS  GridGenus.Top.insertOne
+KERNEL REPLAY PASS  GridGenus.Top.youngsVerified
+KERNEL REPLAY PASS  GridGenus.Top.classicalYoungs
+KERNEL REPLAY PASS  GridGenus.Top.finiteGraphTriangulation
+KERNEL REPLAY PASS  GridGenus.Top.classicalYoungsCuts
+KERNEL REPLAY PASS  GridGenus.Top.lowerFiniteGraph
+KERNEL REPLAY PASS  GridGenus.Top.youngsEmbedding
+KERNEL REPLAY PASS  GridGenus.Top.grid_continuous
+KERNEL REPLAY PASS  GridGenus.Top.Code.youngs_connected
+KERNEL REPLAY PASS  GridGenus.Top.Ribbon.classification
+KERNEL REPLAY PASS  GridGenus.Top.GeometryBridge.correspondence
+KERNEL REPLAY PASS  GridGenus.Top.GeometryBridge.youngs
+KERNEL REPLAY PASS  GridGenus.Top.Periods.euler_periods
+KERNEL REPLAY PASS  GridGenus.Top.Tiling.deficit_invariant
+KERNEL REPLAY PASS  GridGenus.Top.Polygon.polygon_euler
+KERNEL REPLAY PASS  GridGenus.Top.Polygon.classified_iff
+KERNEL REPLAY PASS  GridGenus.Top.Polygon.HasGenus.euler
+KERNEL REPLAY PASS  GridGenus.Top.Polygon.euler_genus_iff
+KERNEL REPLAY PASS  GridGenus.Top.Polygon.roundSphere_iff
+KERNEL REPLAY PASS  GridGenus.Top.OrientableSurface.rank_even
+KERNEL REPLAY PASS  GridGenus.Top.period_euler
+KERNEL REPLAY PASS  GridGenus.Top.Polygon.HasGenus.period
+KERNEL REPLAY PASS  GridGenus.Top.dual_component_iff
+KERNEL REPLAY PASS  GridGenus.Top.Patch.absorb_disk
+KERNEL REPLAY PASS  GridGenus.Top.forest_cellular
+KERNEL REPLAY PASS  GridGenus.Top.cut_to_disks
+KERNEL REPLAY PASS  GridGenus.Top.minimum_ordered
+KERNEL REPLAY PASS  GridGenus.Top.Radial.StarDisk.collapse
+KERNEL REPLAY PASS  GridGenus.Top.Collapse.push_cuts
+KERNEL REPLAY PASS  GridGenus.Top.youngs_tiled
+KERNEL REPLAY PASS  GridGenus.Top.cuts_subcomplex
+KERNEL REPLAY PASS  GridGenus.Top.youngs_subcomplex
+KERNEL REPLAY PASS  GridGenus.Top.youngs_period
+KERNEL REPLAY PASS  GridGenus.Top.grid_presented_min
+KERNEL REPLAY PASS  GridGenus.Top.GeometryBridge.youngs_marked
+KERNEL REPLAY PASS  GridGenus.Top.Charts.chart_subdivision
+KERNEL REPLAY PASS  GridGenus.Top.graph_in_charts
+KERNEL REPLAY PASS  GridGenus.Top.finite_youngs
+KERNEL REPLAY PASS  GridGenus.Top.finite_sphere
+KERNEL REPLAY PASS  GridGenus.Top.lower_embedding
+KERNEL REPLAY PASS  GridGenus.Top.minimum_iff
+KERNEL REPLAY PASS  GridGenus.Top.relative_cuts
+KERNEL REPLAY PASS  GridGenus.Top.youngs_reduction
+KERNEL REPLAY PASS  GridGenus.Top.Puncture.youngs_singleton
+KERNEL REPLAY PASS  GridGenus.Top.DiskCuts.one_disk
+KERNEL REPLAY PASS  GridGenus.Top.full_iff
+KERNEL REPLAY PASS  GridGenus.Top.full_reduction
+KERNEL REPLAY PASS  GridGenus.Top.Schema.rim_shift
+KERNEL REPLAY PASS  GridGenus.Top.Schema.rim_four
+KERNEL REPLAY PASS  GridGenus.Top.Schema.disk_cut
+KERNEL REPLAY PASS  GridGenus.Top.Schema.fold_disk
+KERNEL REPLAY PASS  GridGenus.Top.Schema.Cut.presents
+KERNEL REPLAY PASS  GridGenus.Top.Schema.Presents.exchange
+KERNEL REPLAY PASS  GridGenus.Top.Schema.Moves.realize
+KERNEL REPLAY PASS  GridGenus.Top.Schema.normalize
+KERNEL REPLAY PASS  GridGenus.Top.Schema.merge_faces
+KERNEL REPLAY PASS  GridGenus.Top.Schema.Chamber.present
+KERNEL REPLAY PASS  GridGenus.Top.Schema.quotient_of_word
+KERNEL REPLAY PASS  GridGenus.Top.Schema.genus_of_normal
+KERNEL REPLAY PASS  GridGenus.Top.Tiling.exists_genus
+KERNEL REPLAY PASS  GridGenus.Top.polygonClassification
+KERNEL REPLAY PASS  GridGenus.Top.OrientableSurface.standard_genus
+KERNEL REPLAY PASS  GridGenus.Top.OrientableSurface.homeo_iff
+KERNEL REPLAY PASS  GridGenus.Top.classical_minimum_iff
+KERNEL REPLAY PASS  GridGenus.Top.classical_youngs_compatible
+KERNEL REPLAY PASS  GridGenus.Top.youngs_of_relative
+KERNEL REPLAY PASS  GridGenus.Top.finite_pinch
+KERNEL REPLAY PASS  GridGenus.Top.Schema.Frame.chart_descend
+KERNEL REPLAY PASS  GridGenus.Top.Schema.Frame.Filling.realize
+KERNEL REPLAY PASS  GridGenus.Top.Schema.Frame.Filling.compatible
+KERNEL REPLAY PASS  GridGenus.Top.Compatible.filling
+KERNEL REPLAY PASS  GridGenus.Top.compatible_iff_filled
+KERNEL REPLAY PASS  GridGenus.Top.classical_youngs_filled
+KERNEL REPLAY PASS  GridGenus.Top.ArcNetwork.induct_connected
+KERNEL REPLAY PASS  GridGenus.Top.Insertion.extend
+KERNEL REPLAY PASS  GridGenus.Top.relative_iff_insert
+KERNEL REPLAY PASS  GridGenus.Top.youngs_of_insert
+KERNEL REPLAY PASS  GridGenus.Top.ArcNetwork.local_star_at
+KERNEL REPLAY PASS  GridGenus.Top.LocalStar.first_exit
+KERNEL REPLAY PASS  GridGenus.Top.FirstExit.smaller_disk
+KERNEL REPLAY PASS  GridGenus.Top.ArcNetwork.straight_chart
+KERNEL REPLAY PASS  GridGenus.Top.DiskStar.straighten_of_add
+KERNEL REPLAY PASS  GridGenus.Top.DiskStar.angle_sector
+KERNEL REPLAY PASS  GridGenus.Top.DiskStar.sector_extend
+KERNEL REPLAY PASS  GridGenus.Top.DiskStar.double_cover
+KERNEL REPLAY PASS  GridGenus.Top.DiskStar.DoubleDisk.lift
+KERNEL REPLAY PASS  GridGenus.Top.DiskStar.odd_extension
+KERNEL REPLAY PASS  GridGenus.Top.DiskStar.DiskCrosscut.triangle
+KERNEL REPLAY PASS  GridGenus.Top.DiskStar.DiskCrosscut.slit
+KERNEL REPLAY PASS  GridGenus.Top.DiskStar.DiskCrosscut.stars
+KERNEL REPLAY PASS  GridGenus.Top.relative_from_crosscuts
+KERNEL REPLAY PASS  GridGenus.Top.youngs_from_crosscuts
+KERNEL REPLAY PASS  GridGenus.Top.DiskStar.fixed_disk_onto
+KERNEL REPLAY PASS  GridGenus.Top.DiskStar.endpoints_move
+KERNEL REPLAY PASS  GridGenus.Top.DiskStar.half_glue
+KERNEL REPLAY PASS  GridGenus.Top.DiskStar.PlaneSchoenflies.crosscut
+KERNEL REPLAY PASS  GridGenus.Top.relative_iff_radial
+KERNEL REPLAY PASS  GridGenus.Top.youngs_from_schoenflies
+KERNEL REPLAY PASS  GridGenus.Top.Oscillation.obstruction
+KERNEL REPLAY PASS  GridGenus.Top.OrientableSurface.unique_genus
+KERNEL REPLAY PASS  GridGenus.Top.lower_classical
+KERNEL REPLAY PASS  GridGenus.Top.minimum_models
+KERNEL REPLAY PASS  GridGenus.Top.classical_youngs_models
+KERNEL REPLAY PASS  GridGenus.Top.ArcNetwork.chop
+KERNEL REPLAY PASS  GridGenus.Top.LocallyRadial.cover
+KERNEL REPLAY PASS  GridGenus.Top.RadialChart.on_spoke
+KERNEL REPLAY PASS  GridGenus.Top.linearize_arc
+KERNEL REPLAY PASS  GridGenus.Top.LinearCover.chart_piece
+KERNEL REPLAY PASS  GridGenus.Top.ArcNetwork.linear_cover
+KERNEL REPLAY PASS  GridGenus.Top.FiniteGraphImage.linear_cover
+KERNEL REPLAY PASS  GridGenus.Top.relative_iff_linear
+KERNEL REPLAY PASS  GridGenus.Top.youngs_from_linear
+Checking Conjecture 1
+REACHED Schoenflies.jordan_schoenflies_of_homeomorph
+REACHED GridGenus.Top.DiskStar.planeSchoenflies
+REACHED GridGenus.Top.insertLinear
+REACHED GridGenus.Top.relativeTriangulation
+REACHED GridGenus.Top.finiteGraphTriangulation
+REACHED GridGenus.Top.Tiling.exists_genus
+REACHED GridGenus.Top.Polygon.HasGenus.euler
+REACHED GridGenus.Top.Polygon.euler_genus_iff
+REACHED GridGenus.Top.upper_continuous
+REACHED GridGenus.Top.Suppression.branch
+REACHED GridGenus.Top.Suppression.chain
+REACHED GridGenus.Top.Suppression.Chain.faces
+REACHED GridGenus.Top.Suppression.Chain.counts
+REACHED GridGenus.Top.Suppression.suppress_counts
+REACHED GridGenus.Top.Suppression.suppress_deficit
+REACHED GridGenus.Top.Suppression.restriction_le
+REACHED GridGenus.Top.Suppression.recover
+REACHED GridGenus.Top.Suppression.recover_embedding
+REACHED GridGenus.Top.grid_lower
+REACHED GridGenus.Top.grid_attained
+REACHED GridGenus.Top.grid_least
+REACHED GridGenus.grid_genus
+REACHED GridGenus.Surface.prop3_one
+REACHED GridGenus.Surface.prop3_two
+REACHED GridGenus.Surface.prop3_three
+REACHED GridGenus.Top.MillichapSalinas.one_even
+REACHED GridGenus.Top.MillichapSalinas.two_even
+REACHED GridGenus.Top.MillichapSalinas.three_even
+DEPENDENCY PASS  roots=1  constants=41717  axioms=[Quot.sound, Classical.choice, propext]
+Checking the value, lower bound, witness and cellularity
+REACHED GridGenus.Top.grid_lower
+REACHED GridGenus.Top.grid_attained
+REACHED GridGenus.Top.grid_minimum_cellular
+REACHED GridGenus.Top.classicalYoungsCuts
+DEPENDENCY PASS  roots=1  constants=42115  axioms=[Quot.sound, Classical.choice, propext]
+Checking the minimum among continuous injections
+REACHED GridGenus.Top.MillichapSalinas.all_orders
+REACHED GridGenus.Top.MillichapSalinas.least
+REACHED GridGenus.Top.MillichapSalinas.continuous_embedding
+REACHED GridGenus.Top.Suppression.recover_embedding
+REACHED GridGenus.Top.grid_attained
+DEPENDENCY PASS  roots=1  constants=41690  axioms=[Quot.sound, Classical.choice, propext]
+Checking minimality at the stated value
+REACHED GridGenus.Top.grid_lower
+REACHED GridGenus.Top.grid_minimum_cellular
+REACHED GridGenus.Top.MillichapSalinas.continuous_embedding
+REACHED GridGenus.Top.MillichapSalinas.all_orders
+DEPENDENCY PASS  roots=1  constants=42169  axioms=[Quot.sound, Classical.choice, propext]
+Checking Youngs
+REACHED Schoenflies.jordan_schoenflies_of_homeomorph
+REACHED GridGenus.Top.DiskStar.planeSchoenflies
+REACHED GridGenus.Top.insertLinear
+REACHED GridGenus.Top.relativeTriangulation
+REACHED GridGenus.Top.polygonClassification
+DEPENDENCY PASS  roots=1  constants=40698  axioms=[Quot.sound, Classical.choice, propext]
+DEPENDENCY PASS  roots=14139  constants=47204  axioms=[Quot.sound, Classical.choice, propext]
+Modules 127; safe additions 14139; theorem declarations incl. generated 10915
+Compiler support (unsafe or partial) excluded by Lean.Replay: 16
+KERNEL REPLAY PASS  GridGenus.Top.MillichapSalinas.conjecture_one

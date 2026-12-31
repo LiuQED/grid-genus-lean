@@ -1,0 +1,5 @@
+ThinWitness.counterexample :
+  (∃ R, Faces R fs) ∧
+    2 * 2 + 3 * 5 * 2 + fs.length = 2 + edges 3 5 2 ∧
+      (∀ (g : Nat), feasible 3 5 2 g → 2 ≤ g) ∧ ¬extra + quota 3 5 2 + 4 * fs.length ≤ fs.flatten.length
+'ThinWitness.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]

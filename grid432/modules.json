@@ -1,0 +1,1768 @@
+{
+  "GridGenus": {
+    "file": "GridGenus.lean",
+    "lines": 514,
+    "sha256": "c46bde8e8b53f5fc21c7671c2375cc7071860c8515513bb1c0f1728ad154e0c4",
+    "imports": [
+      "Std"
+    ],
+    "originals": {
+      "GridGenus": 1
+    }
+  },
+  "Geometry": {
+    "file": "Geometry.lean",
+    "lines": 22,
+    "sha256": "84e66a2572edd5efd9476901379adc1090064b56e41453db4adf84361bb4094c",
+    "imports": [
+      "GridGenus"
+    ],
+    "originals": {
+      "Geometry": 1
+    }
+  },
+  "Sums": {
+    "file": "Sums.lean",
+    "lines": 110,
+    "sha256": "e77ef43b6ef61e1e73102dd7bce0d93baf3aa1329aa561fc6a59ccc0062c0a84",
+    "imports": [
+      "Geometry"
+    ],
+    "originals": {
+      "Sums": 1
+    }
+  },
+  "Box": {
+    "file": "Box.lean",
+    "lines": 151,
+    "sha256": "93e7ad4bae145a4049e57f878f4b829f04877265996349c05ab963593e085d34",
+    "imports": [
+      "Sums"
+    ],
+    "originals": {
+      "Box": 1
+    }
+  },
+  "UpperBase": {
+    "file": "UpperBase.lean",
+    "lines": 153,
+    "sha256": "7c9a312a55838a6f5b94ee2faa2152877b0ab38571f2d60e8ec88336e1238a04",
+    "imports": [
+      "GridGenus"
+    ],
+    "originals": {
+      "UpperBase": 1
+    }
+  },
+  "UpperLocal": {
+    "file": "UpperLocal.lean",
+    "lines": 140,
+    "sha256": "69278e1da58d8609c52ce243fe53824fc29c67d15c44ddef96be024ce2cfc48d",
+    "imports": [
+      "UpperBase"
+    ],
+    "originals": {
+      "UpperLocal": 1
+    }
+  },
+  "UpperSquare": {
+    "file": "UpperSquare.lean",
+    "lines": 93,
+    "sha256": "5b8a5a35833f75074442703c96b009b952f6849b8c39586d23753cea9203a485",
+    "imports": [
+      "UpperLocal"
+    ],
+    "originals": {
+      "UpperSquare": 1
+    }
+  },
+  "Upper": {
+    "file": "Upper.lean",
+    "lines": 63,
+    "sha256": "a587eb502ca4f35152805e0938888fcdf5a91d30d787864e1b9039c89db7b4b8",
+    "imports": [
+      "UpperSquare"
+    ],
+    "originals": {
+      "Upper": 1
+    }
+  },
+  "UpperCount": {
+    "file": "UpperCount.lean",
+    "lines": 124,
+    "sha256": "2eb3d5b3ec52532ffeec3c7b3e1503169871510e8d714d5a145aaf1cca43e989",
+    "imports": [
+      "Box",
+      "Upper"
+    ],
+    "originals": {
+      "UpperCount": 1
+    }
+  },
+  "Orbits": {
+    "file": "Orbits.lean",
+    "lines": 182,
+    "sha256": "d9878681630a2eeecc4f9d39b43ff9255f605d4057e176dc6d2c6ecd294963e4",
+    "imports": [
+      "Box",
+      "UpperBase"
+    ],
+    "originals": {
+      "Orbits": 1
+    }
+  },
+  "LongFaces": {
+    "file": "LongFaces.lean",
+    "lines": 141,
+    "sha256": "8db3104c4d3edfcd284498f6e13163e6a4134c65658504c984a90d55531a2c86",
+    "imports": [
+      "Orbits",
+      "Upper"
+    ],
+    "originals": {
+      "LongFaces": 1
+    }
+  },
+  "Tags": {
+    "file": "Tags.lean",
+    "lines": 99,
+    "sha256": "5f1dd4b49bc10fd827dbae4a2489ede2c3df4ddd1a013ae67348e4f5b1b0d86c",
+    "imports": [
+      "LongFaces"
+    ],
+    "originals": {
+      "Tags": 1
+    }
+  },
+  "Incidence": {
+    "file": "Incidence.lean",
+    "lines": 96,
+    "sha256": "22504a7f75e3570b7a4629dd9b30fc463850c3d6d1fa32be6950c7dc3eae5c7c",
+    "imports": [
+      "Tags"
+    ],
+    "originals": {
+      "Incidence": 1
+    }
+  },
+  "Planar": {
+    "file": "Planar.lean",
+    "lines": 507,
+    "sha256": "4363d35052e859e1b67e3b4ea20e70078eb19ae247c9700b73d5a74a23b43fcf",
+    "imports": [
+      "Geometry"
+    ],
+    "originals": {
+      "Planar": 1
+    }
+  },
+  "Local": {
+    "file": "Local.lean",
+    "lines": 673,
+    "sha256": "6f8e8ed1e9ce2050b9c55c4a2774f87a4d8c46fe4f6a08cb051d014c608e9f74",
+    "imports": [
+      "Planar"
+    ],
+    "originals": {
+      "Local": 1
+    }
+  },
+  "Parity": {
+    "file": "Parity.lean",
+    "lines": 111,
+    "sha256": "7d6d16a47c5de85c333d9278a47aa45f2f2e41b5a99f651f94a3d20d1255d6b5",
+    "imports": [
+      "Incidence",
+      "Local"
+    ],
+    "originals": {
+      "Parity": 1
+    }
+  },
+  "Formula": {
+    "file": "Formula.lean",
+    "lines": 83,
+    "sha256": "0cdf344bef80ff35b615169bebbcd1f293049082074e4a06b9842f5d78d97f58",
+    "imports": [
+      "UpperCount",
+      "Parity"
+    ],
+    "originals": {
+      "Formula": 1
+    }
+  },
+  "Relabel": {
+    "file": "Relabel.lean",
+    "lines": 144,
+    "sha256": "b7806f5879144533cae0a613b3f8fd6acb4053e08befb8520001c95eba24ae67",
+    "imports": [
+      "LongFaces"
+    ],
+    "originals": {
+      "Relabel": 1
+    }
+  },
+  "Swap": {
+    "file": "Swap.lean",
+    "lines": 334,
+    "sha256": "8675d966886e67c976dd74a52437e8c64d2b15d42aeec37e1a1823be19afcc24",
+    "imports": [
+      "Orbits"
+    ],
+    "originals": {
+      "Swap": 1
+    }
+  },
+  "VertexCycles": {
+    "file": "VertexCycles.lean",
+    "lines": 75,
+    "sha256": "28d3f9a4db3380781f0ff27ce78ca0a9ec1e8bacdb512c2413dc984c7f8bfc15",
+    "imports": [
+      "Swap",
+      "LongFaces"
+    ],
+    "originals": {
+      "VertexCycles": 1
+    }
+  },
+  "Activate": {
+    "file": "Activate.lean",
+    "lines": 191,
+    "sha256": "778f00e8c7b14c84c23903ae9f674b7530a339f98a168ddb87d438a3d05e8224",
+    "imports": [
+      "VertexCycles"
+    ],
+    "originals": {
+      "Activate": 1
+    }
+  },
+  "Forest": {
+    "file": "Forest.lean",
+    "lines": 93,
+    "sha256": "e01a8583d5dafe4d03a666dd3d219bdeb80fd00370651bdf09194387d92d8e72",
+    "imports": [
+      "Activate"
+    ],
+    "originals": {
+      "Forest": 1
+    }
+  },
+  "StripBase": {
+    "file": "StripBase.lean",
+    "lines": 29,
+    "sha256": "b67cb0b5cae0a2c05b38c6e5976deb5f02cc79fd8408e3adc370058628ba5220",
+    "imports": [
+      "Orbits"
+    ],
+    "originals": {
+      "StripBase": 1
+    }
+  },
+  "BlockEdges": {
+    "file": "BlockEdges.lean",
+    "lines": 92,
+    "sha256": "cccbcf9880f7abeb642c7266767cc131d579aed61ecfc3796e1a9cfec1e8d1bd",
+    "imports": [
+      "StripBase",
+      "Activate"
+    ],
+    "originals": {
+      "BlockEdges": 1
+    }
+  },
+  "BlockTags": {
+    "file": "BlockTags.lean",
+    "lines": 57,
+    "sha256": "188713b84c91a8705b959b79ea9a51dab848720a6cf3f2ac96d6387b0412cc01",
+    "imports": [
+      "BlockEdges"
+    ],
+    "originals": {
+      "BlockTags": 1
+    }
+  },
+  "ThetaGap": {
+    "file": "ThetaGap.lean",
+    "lines": 152,
+    "sha256": "14b87aff34fa8c645833e69e5e663794d9ab92a73e2485ddd4edb36f0677f0f9",
+    "imports": [
+      "Swap"
+    ],
+    "originals": {
+      "ThetaGap": 1
+    }
+  },
+  "ThetaTri": {
+    "file": "ThetaTri.lean",
+    "lines": 111,
+    "sha256": "e95d0264cd08b41379d179662489425d2a9fee1f429c26e84c5be34629e6873f",
+    "imports": [
+      "ThetaGap"
+    ],
+    "originals": {
+      "ThetaTri": 1
+    }
+  },
+  "Theta": {
+    "file": "Theta.lean",
+    "lines": 99,
+    "sha256": "34c7cce44c8b17018fddee5ccab21420007d330f3f28251f3811872f6ff040da",
+    "imports": [
+      "ThetaTri"
+    ],
+    "originals": {
+      "Theta": 1
+    }
+  },
+  "ThetaCount": {
+    "file": "ThetaCount.lean",
+    "lines": 118,
+    "sha256": "f1aa4f1900977b3bfea6867fbf257fdf73c6cd94af321ab52a525709571db950",
+    "imports": [
+      "Theta"
+    ],
+    "originals": {
+      "ThetaCount": 1
+    }
+  },
+  "StarJoin": {
+    "file": "StarJoin.lean",
+    "lines": 105,
+    "sha256": "298bf49235ca17cd3d73349bc15dd184c0d032d63570fc61eef6129453551eaa",
+    "imports": [
+      "Forest",
+      "BlockTags",
+      "ThetaCount"
+    ],
+    "originals": {
+      "StarJoin": 1
+    }
+  },
+  "BlockCost": {
+    "file": "BlockCost.lean",
+    "lines": 66,
+    "sha256": "59bb229dbf75ceb708d5ca00c9b921a17d167a18a847cde881cdf69e9707b6f5",
+    "imports": [
+      "StarJoin"
+    ],
+    "originals": {
+      "BlockCost": 1
+    }
+  },
+  "Strips": {
+    "file": "Strips.lean",
+    "lines": 215,
+    "sha256": "efe826332cfb920f2187a7ba99361eb590a9ac5ba6f22457cbfd854ff50d4a61",
+    "imports": [
+      "StripBase"
+    ],
+    "originals": {
+      "Strips": 1
+    }
+  },
+  "FaceCycles": {
+    "file": "FaceCycles.lean",
+    "lines": 165,
+    "sha256": "b4c7c88e3003b0dd8202c8174b2665e21ba76d70c0e871fe5cb31e086c29e592",
+    "imports": [
+      "Swap",
+      "LongFaces"
+    ],
+    "originals": {
+      "FaceCycles": 1
+    }
+  },
+  "ThinBound": {
+    "file": "ThinBound.lean",
+    "lines": 125,
+    "sha256": "5142206f7cd7c4ced334d249ad5c058657fb43b6647588cfead61cb04af882b8",
+    "imports": [
+      "BlockCost",
+      "Strips",
+      "FaceCycles"
+    ],
+    "originals": {
+      "ThinBound": 1
+    }
+  },
+  "EulerParity": {
+    "file": "EulerParity.lean",
+    "lines": 169,
+    "sha256": "25ec232c30fce0f4ac8ff7a40c07fafd63fb9dea3a802ec8961d642dc4b3fb3d",
+    "imports": [
+      "Activate"
+    ],
+    "originals": {
+      "EulerParity": 1
+    }
+  },
+  "Multiplicity": {
+    "file": "Multiplicity.lean",
+    "lines": 124,
+    "sha256": "c7cf5b360af27988e87ef95334982177b834faba1471ada8d79e965aac4ddabf",
+    "imports": [
+      "Parity"
+    ],
+    "originals": {
+      "Multiplicity": 1
+    }
+  },
+  "Minimum": {
+    "file": "Minimum.lean",
+    "lines": 128,
+    "sha256": "731e35c2847c25c9f6172c711677e94a9350b02750013eb1fb53eeb71dc7b63c",
+    "imports": [
+      "Formula",
+      "Relabel",
+      "ThinBound",
+      "EulerParity",
+      "Multiplicity"
+    ],
+    "originals": {
+      "Minimum": 1
+    }
+  },
+  "RotationSpec": {
+    "file": "RotationSpec.lean",
+    "lines": 94,
+    "sha256": "2892cd1a9a78ae436408fb45341e39d75308df7573aabf71b9cb95f98ba71fed",
+    "imports": [
+      "Orbits"
+    ],
+    "originals": {
+      "RotationSpec": 1
+    }
+  },
+  "ExactHits": {
+    "file": "ExactHits.lean",
+    "lines": 153,
+    "sha256": "1bf8f414f07ea464fb172d70e9644ea06fd8951ccaa822c9c1493090da4c5d9f",
+    "imports": [
+      "Incidence"
+    ],
+    "originals": {
+      "ExactHits": 1
+    }
+  },
+  "GridTheorem": {
+    "file": "GridTheorem.lean",
+    "lines": 95,
+    "sha256": "4a01c5cebbac9f7cb0fbdfa79442bd17ed903539b72a4ee2895a833c0c2c398f",
+    "imports": [
+      "Minimum",
+      "RotationSpec",
+      "ExactHits"
+    ],
+    "originals": {
+      "GridTheorem": 1
+    }
+  },
+  "Attach": {
+    "file": "Attach.lean",
+    "lines": 193,
+    "sha256": "781e100f015d2e68367fd2091245e8a70ac898e66025661c04f6899103b64f56",
+    "imports": [
+      "Activate"
+    ],
+    "originals": {
+      "Attach": 1
+    }
+  },
+  "Return": {
+    "file": "Return.lean",
+    "lines": 237,
+    "sha256": "2ff2fc611d37fcb9f973c8a302e4836da476f0e623d50d6af921b3ebec568bd0",
+    "imports": [
+      "Activate"
+    ],
+    "originals": {
+      "Return": 1
+    }
+  },
+  "Maps": {
+    "file": "Maps.lean",
+    "lines": 134,
+    "sha256": "75d54271e1f67898cc9836f8f242050f5f9ab5fc3e93a0d06466d024abd26617",
+    "imports": [
+      "GridTheorem",
+      "Attach",
+      "Return"
+    ],
+    "originals": {
+      "Maps": 1
+    }
+  },
+  "Restrict": {
+    "file": "Restrict.lean",
+    "lines": 120,
+    "sha256": "4bdd348e16b36388d8e17a996cc9868fce82c56f0589eae70e0309a5b9c01029",
+    "imports": [
+      "RotationSpec",
+      "FaceCycles",
+      "VertexCycles"
+    ],
+    "originals": {
+      "Restrict": 1
+    }
+  },
+  "Ambient": {
+    "file": "Ambient.lean",
+    "lines": 148,
+    "sha256": "fad8c17e71ae1789ee6529a3c34df62e7980541e52c142d70fdba4ace548c1a0",
+    "imports": [
+      "Maps",
+      "Restrict"
+    ],
+    "originals": {
+      "Ambient": 1
+    }
+  },
+  "TopoImports": {
+    "file": "TopoImports.lean",
+    "lines": 12,
+    "sha256": "8f2589772ccd4dcb4dcdf9ba3959ae5e8f1d9fe289286f4291c6df33e661674e",
+    "imports": [
+      "Mathlib.Geometry.Manifold.ChartedSpace",
+      "Mathlib.Analysis.SpecialFunctions.Trigonometric.Angle",
+      "Mathlib.Topology.Homotopy.Basic",
+      "Mathlib.Topology.Path",
+      "Mathlib.Tactic.Linarith",
+      "Mathlib.Tactic.FinCases",
+      "Mathlib.Tactic.Positivity",
+      "Mathlib.Tactic.FieldSimp",
+      "Mathlib.Tactic.Ring",
+      "Mathlib.GroupTheory.Perm.Cycle.Type",
+      "Ambient"
+    ],
+    "originals": {
+      "TopoImports": 1
+    }
+  },
+  "OpenDisk": {
+    "file": "OpenDisk.lean",
+    "lines": 92,
+    "sha256": "164bc06dea643a25fd48d32dc51ddbbff83cb644dc56d64600381b2ef0efeced",
+    "imports": [
+      "TopoImports"
+    ],
+    "originals": {
+      "OpenDisk": 1
+    }
+  },
+  "BoundaryStatement": {
+    "file": "BoundaryStatement.lean",
+    "lines": 14,
+    "sha256": "0f0bf00a0ca18de207605c20824e73c2e342d34b283321eb180f0d5e24c378ee",
+    "imports": [
+      "OpenDisk"
+    ],
+    "originals": {
+      "BoundaryStatement": 1
+    }
+  },
+  "Polar": {
+    "file": "Polar.lean",
+    "lines": 262,
+    "sha256": "1cc436748865fa2e9fad70baa3c9ab634c5a12ef6e49667ad9986a28bdc73951",
+    "imports": [
+      "TopoImports"
+    ],
+    "originals": {
+      "Polar": 1
+    }
+  },
+  "Schoenflies.Plane": {
+    "file": "Schoenflies/Plane.lean",
+    "lines": 236,
+    "sha256": "c313e109f1ce99adcc4b1e7d551c0008f7887f448c496520c0a26a0315c8a0da",
+    "imports": [
+      "Mathlib.Analysis.InnerProductSpace.PiL2",
+      "Mathlib.Analysis.Convex.Topology",
+      "Mathlib.Topology.MetricSpace.Thickening"
+    ],
+    "originals": {
+      "Schoenflies.Plane": 1
+    }
+  },
+  "Schoenflies.Curve": {
+    "file": "Schoenflies/Curve.lean",
+    "lines": 157,
+    "sha256": "1012c9dbd15677efe36dba37b040d7de3c765ab513eec0138c1af8514a3dd966",
+    "imports": [
+      "Schoenflies.Plane",
+      "Mathlib.Topology.UnitInterval"
+    ],
+    "originals": {
+      "Schoenflies.Curve": 1
+    }
+  },
+  "PlaneCurve": {
+    "file": "PlaneCurve.lean",
+    "lines": 76,
+    "sha256": "8b7ef00ff47a56bad6d8b575783538257d18050eb6275e96bdacc6ef9bcdd5c3",
+    "imports": [
+      "BoundaryStatement",
+      "Polar",
+      "Schoenflies.Curve",
+      "Mathlib.Topology.Homeomorph.Lemmas",
+      "Mathlib.Topology.Order.ProjIcc"
+    ],
+    "originals": {
+      "PlaneCurve": 1
+    }
+  },
+  "Schoenflies.Graph.Walk": {
+    "file": "Schoenflies/Graph/Walk.lean",
+    "lines": 539,
+    "sha256": "dbd2b1d1b6de760cc78d5419bc37a9ea4f005d69fd919a0c717a6d39264a9c5e",
+    "imports": [
+      "Mathlib.Combinatorics.Graph.Subgraph",
+      "Mathlib.Combinatorics.Graph.Delete",
+      "Mathlib.Data.List.Basic"
+    ],
+    "originals": {
+      "Schoenflies.Graph.Walk": 1
+    }
+  },
+  "Schoenflies.PolyPath": {
+    "file": "Schoenflies/PolyPath.lean",
+    "lines": 170,
+    "sha256": "0ccc8e266ea21bb6de49016efe80a968213b275093d42f5e65e0914a13b181cd",
+    "imports": [
+      "Schoenflies.Plane",
+      "Mathlib.Analysis.Convex.PathConnected"
+    ],
+    "originals": {
+      "Schoenflies.PolyPath": 1
+    }
+  },
+  "Schoenflies.Square": {
+    "file": "Schoenflies/Square.lean",
+    "lines": 264,
+    "sha256": "29a0129a6ae5f88ef6536d026f9f40a66330ae8c8c3e7d656a79b17347695a69",
+    "imports": [
+      "Schoenflies.Plane"
+    ],
+    "originals": {
+      "Schoenflies.Square": 1
+    }
+  },
+  "Schoenflies.UniformBound": {
+    "file": "Schoenflies/UniformBound.lean",
+    "lines": 59,
+    "sha256": "ef5cfd476900bb4fd82672d5b57ea719e28b6c1953623cca48e33f625a82f64d",
+    "imports": [
+      "Schoenflies.Plane"
+    ],
+    "originals": {
+      "Schoenflies.UniformBound": 1
+    }
+  },
+  "JordanBatch01": {
+    "file": "JordanBatch01.lean",
+    "lines": 4404,
+    "sha256": "20fb74fc6b9eb23b48cfccb3947e2be774ecc9d37dcb1fba158e2cd9fb6f6410",
+    "imports": [
+      "Mathlib.Analysis.Normed.Affine.AddTorsor",
+      "Mathlib.Combinatorics.Graph.Delete",
+      "Mathlib.Data.Set.Card",
+      "Mathlib.Data.Set.Finite.Basic",
+      "Mathlib.LinearAlgebra.AffineSpace.FiniteDimensional",
+      "Mathlib.Topology.Connected.LocallyConnected",
+      "Mathlib.Topology.Order.Bornology",
+      "Schoenflies.Curve",
+      "Schoenflies.Graph.Walk",
+      "Schoenflies.Plane",
+      "Schoenflies.PolyPath",
+      "Schoenflies.Square",
+      "Schoenflies.UniformBound"
+    ],
+    "originals": {
+      "Schoenflies.Accessible": 17,
+      "Schoenflies.Line": 289,
+      "Schoenflies.Graph.TwoConnected": 623,
+      "Schoenflies.Graph.PathGraph": 1007,
+      "Schoenflies.Graph.Cycle": 1346,
+      "Schoenflies.Subarc": 1672,
+      "Schoenflies.SquareMover": 2006,
+      "Schoenflies.Polygonal": 2661,
+      "Schoenflies.SegmentMeet": 2833,
+      "Schoenflies.PolygonalCarrier": 2906,
+      "Schoenflies.LocallyPolygonal": 3126,
+      "Schoenflies.Graph.Component": 3531,
+      "Schoenflies.Graph.Ear": 3916,
+      "Schoenflies.Graph.TwoPaths": 4291
+    }
+  },
+  "Schoenflies.Bounded": {
+    "file": "Schoenflies/Bounded.lean",
+    "lines": 76,
+    "sha256": "eefb83941cf808e288c487ecd32ac4f322c6472d70c6f45cffbf4f861f8bb2e1",
+    "imports": [
+      "Schoenflies.Square"
+    ],
+    "originals": {
+      "Schoenflies.Bounded": 1
+    }
+  },
+  "Schoenflies.Concatenate": {
+    "file": "Schoenflies/Concatenate.lean",
+    "lines": 314,
+    "sha256": "e3553ba8c9f41fe2908a69a86803c8d515af0e5f77150efaf0a723ba69945b77",
+    "imports": [
+      "Schoenflies.Curve"
+    ],
+    "originals": {
+      "Schoenflies.Concatenate": 1
+    }
+  },
+  "Schoenflies.Graph.Degree": {
+    "file": "Schoenflies/Graph/Degree.lean",
+    "lines": 394,
+    "sha256": "d6df00066ff52b15b4d140b80848416856ca289b687dbdb512f0529212048a52",
+    "imports": [
+      "Mathlib.Combinatorics.Graph.Subgraph",
+      "Mathlib.Data.Set.Card",
+      "Mathlib.Algebra.BigOperators.Group.Finset.Piecewise"
+    ],
+    "originals": {
+      "Schoenflies.Graph.Degree": 1
+    }
+  },
+  "Schoenflies.Direction": {
+    "file": "Schoenflies/Direction.lean",
+    "lines": 454,
+    "sha256": "1a0a4d0fc5be8f88c354fa7398c26fc0fa442f896f8b815aa0c3480c0da8e872",
+    "imports": [
+      "Schoenflies.Plane"
+    ],
+    "originals": {
+      "Schoenflies.Direction": 1
+    }
+  },
+  "Schoenflies.Strip": {
+    "file": "Schoenflies/Strip.lean",
+    "lines": 1015,
+    "sha256": "ebffc5144cdbbf2f66d9ae0feff5a895e8e3d64e12c04f1c9db62466454b8783",
+    "imports": [
+      "Schoenflies.Direction",
+      "Schoenflies.UniformBound",
+      "Mathlib.Data.ZMod.Basic"
+    ],
+    "originals": {
+      "Schoenflies.Strip": 1
+    }
+  },
+  "Schoenflies.Topology": {
+    "file": "Schoenflies/Topology.lean",
+    "lines": 83,
+    "sha256": "df4d2f7264825c34698d000928793fb6780eac2196656ad11099c6bbc4337df4",
+    "imports": [
+      "Schoenflies.Plane",
+      "Mathlib.Topology.Connected.LocallyConnected"
+    ],
+    "originals": {
+      "Schoenflies.Topology": 1
+    }
+  },
+  "JordanBatch02": {
+    "file": "JordanBatch02.lean",
+    "lines": 4228,
+    "sha256": "765f6da1007a6206f34952f6f1f2347266ab6f723bd2d170a5c9134daee1fd85",
+    "imports": [
+      "JordanBatch01",
+      "Mathlib.Topology.Homeomorph.Lemmas",
+      "Mathlib.Topology.Maps.Basic",
+      "Schoenflies.Bounded",
+      "Schoenflies.Concatenate",
+      "Schoenflies.Curve",
+      "Schoenflies.Graph.Degree",
+      "Schoenflies.PolyPath",
+      "Schoenflies.Strip",
+      "Schoenflies.Topology"
+    ],
+    "originals": {
+      "Schoenflies.Graph.Tree": 14,
+      "Schoenflies.CrosscutCells": 417,
+      "Schoenflies.TwoArcs": 883,
+      "Schoenflies.ArcMonotone": 1213,
+      "Schoenflies.ModelCurve": 1544,
+      "Schoenflies.CrosscutAtMostTwo": 2041,
+      "Schoenflies.StripConstants": 2676,
+      "Schoenflies.StripConnected": 2999,
+      "Schoenflies.PolyLocal": 3527,
+      "Schoenflies.Graph.RelativeEar": 3961
+    }
+  },
+  "Schoenflies.Graph.Drawing": {
+    "file": "Schoenflies/Graph/Drawing.lean",
+    "lines": 183,
+    "sha256": "471a7a68dd9787e0f5ebaed4182841cdb0588c4d668218213c50dd8449a9e727",
+    "imports": [
+      "Schoenflies.Curve",
+      "Schoenflies.Topology",
+      "Schoenflies.Bounded",
+      "Schoenflies.Graph.Degree"
+    ],
+    "originals": {
+      "Schoenflies.Graph.Drawing": 1
+    }
+  },
+  "Schoenflies.SegmentCut": {
+    "file": "Schoenflies/SegmentCut.lean",
+    "lines": 99,
+    "sha256": "dff4ce54d75eaf877943abee157deb25d13c56c591b309304482899a301c2a4b",
+    "imports": [
+      "Schoenflies.Plane"
+    ],
+    "originals": {
+      "Schoenflies.SegmentCut": 1
+    }
+  },
+  "Schoenflies.SegmentOrder": {
+    "file": "Schoenflies/SegmentOrder.lean",
+    "lines": 340,
+    "sha256": "3ef1fb13ac15c0fbf6cbe1d398c7f5449de6d45c7cbf4abd2337903c0d7fc181",
+    "imports": [
+      "Mathlib.Analysis.Normed.Affine.AddTorsor",
+      "Schoenflies.SegmentCut"
+    ],
+    "originals": {
+      "Schoenflies.SegmentOrder": 1
+    }
+  },
+  "Schoenflies.Subdivide": {
+    "file": "Schoenflies/Subdivide.lean",
+    "lines": 240,
+    "sha256": "0ea322adbb73b9a37ef640ebb1ba7621cc301ad2d6a76ac3b1cdc21798cb9b80",
+    "imports": [
+      "Schoenflies.SegmentCut",
+      "Schoenflies.SegmentOrder"
+    ],
+    "originals": {
+      "Schoenflies.Subdivide": 1
+    }
+  },
+  "JordanBatch03": {
+    "file": "JordanBatch03.lean",
+    "lines": 3963,
+    "sha256": "2440f4c384f91420d3dc1c35b8a28f52131972e613125790bd9e8d9dad905a2a",
+    "imports": [
+      "JordanBatch01",
+      "JordanBatch02",
+      "Mathlib.Combinatorics.Graph.Maps",
+      "Schoenflies.Concatenate",
+      "Schoenflies.Direction",
+      "Schoenflies.Graph.Drawing",
+      "Schoenflies.PolyPath",
+      "Schoenflies.SegmentOrder",
+      "Schoenflies.Square",
+      "Schoenflies.Subdivide",
+      "Schoenflies.UniformBound"
+    ],
+    "originals": {
+      "Schoenflies.CombinatorialInvariance": 15,
+      "Schoenflies.Graph.CycleJordan": 560,
+      "Schoenflies.Graph.Relabel": 796,
+      "Schoenflies.Graph.OuterFace": 1057,
+      "Schoenflies.Graph.VertexSquares": 1204,
+      "Schoenflies.GeneralCrosscut": 1627,
+      "Schoenflies.StripLocal": 2174,
+      "Schoenflies.Overlay": 2627,
+      "Schoenflies.Parity": 2923
+    }
+  },
+  "JordanBatch04": {
+    "file": "JordanBatch04.lean",
+    "lines": 3719,
+    "sha256": "707447ff10013cf1606d3d241f60d8029a484d7f1bf2bcb49f915ac9dc64e558",
+    "imports": [
+      "JordanBatch01",
+      "JordanBatch02",
+      "JordanBatch03",
+      "Schoenflies.Concatenate"
+    ],
+    "originals": {
+      "Schoenflies.Graph.K33": 8,
+      "Schoenflies.FaceCycles": 578,
+      "Schoenflies.Graph.Redrawing": 1227,
+      "Schoenflies.GeneratedStructure": 1893
+    }
+  },
+  "JordanBatch05": {
+    "file": "JordanBatch05.lean",
+    "lines": 4243,
+    "sha256": "47c55e8cf109047d14ae813c14db6f614ab92a6e5a9a2ba525946d6a8a74436c",
+    "imports": [
+      "JordanBatch01",
+      "JordanBatch02",
+      "JordanBatch03",
+      "JordanBatch04",
+      "Schoenflies.Concatenate",
+      "Schoenflies.Strip"
+    ],
+    "originals": {
+      "Schoenflies.ArcCollars": 10,
+      "Schoenflies.OverlayGraph": 1981,
+      "Schoenflies.PolygonBridge": 2384,
+      "Schoenflies.RefinementStars": 3007,
+      "Schoenflies.SimpleArc": 3713
+    }
+  },
+  "JordanBatch06": {
+    "file": "JordanBatch06.lean",
+    "lines": 4068,
+    "sha256": "69e2019c830a11db2d2baec54720d19b03fc7e5a0d3711f1667d530d18c0f502",
+    "imports": [
+      "JordanBatch01",
+      "JordanBatch02",
+      "JordanBatch03",
+      "JordanBatch04",
+      "JordanBatch05",
+      "Schoenflies.Bounded",
+      "Schoenflies.Graph.Drawing",
+      "Schoenflies.Strip",
+      "Schoenflies.UniformBound"
+    ],
+    "originals": {
+      "Schoenflies.SquareMesh": 13,
+      "Schoenflies.PolygonalJordan": 1176,
+      "Schoenflies.SkeletonLocal": 1807,
+      "Schoenflies.AccessibleJoin": 2470,
+      "Schoenflies.SquareMeshConnected": 2904
+    }
+  },
+  "JordanBatch07": {
+    "file": "JordanBatch07.lean",
+    "lines": 3949,
+    "sha256": "815362694d270a4e7351a0fdd6f6bc4ae00fbb7dd5de625eedd0dab628dfd7a8",
+    "imports": [
+      "JordanBatch01",
+      "JordanBatch02",
+      "JordanBatch03",
+      "JordanBatch05",
+      "JordanBatch06",
+      "Schoenflies.UniformBound"
+    ],
+    "originals": {
+      "Schoenflies.ArcComplementPrep": 10,
+      "Schoenflies.ParitySplitting": 1136,
+      "Schoenflies.SkeletonSectors": 1717,
+      "Schoenflies.SquareMeshFixed": 2882
+    }
+  },
+  "JordanBatch08": {
+    "file": "JordanBatch08.lean",
+    "lines": 4351,
+    "sha256": "9a0f2d8d6c26a8625220aaa68cf616156dd070f446231fadae8b77367d77a2db",
+    "imports": [
+      "JordanBatch01",
+      "JordanBatch02",
+      "JordanBatch05",
+      "JordanBatch06",
+      "JordanBatch07",
+      "Schoenflies.Square"
+    ],
+    "originals": {
+      "Schoenflies.PolygonalCrosscut": 10,
+      "Schoenflies.SkeletonAccess": 660,
+      "Schoenflies.LocalGrid": 1546,
+      "Schoenflies.Realization": 2209,
+      "Schoenflies.AlternatingCrosscuts": 3814,
+      "Schoenflies.FreshAccess": 4079
+    }
+  },
+  "JordanBatch09": {
+    "file": "JordanBatch09.lean",
+    "lines": 4019,
+    "sha256": "c8e18d1e9145bcc10052f47ec2ab58d5f50b7e9dafe7a441b8244ee9c65cf6b6",
+    "imports": [
+      "JordanBatch01",
+      "JordanBatch03",
+      "JordanBatch04",
+      "JordanBatch05",
+      "JordanBatch08",
+      "Mathlib.Combinatorics.Graph.Maps"
+    ],
+    "originals": {
+      "Schoenflies.GridAttach": 10,
+      "Schoenflies.FaceCyclesProof": 687,
+      "Schoenflies.PrePolygonSep": 1662,
+      "Schoenflies.PolyArcRealize": 2186,
+      "Schoenflies.Graph.K33Planar": 2931,
+      "Schoenflies.BoundaryCycles": 3480,
+      "Schoenflies.MatchedArc": 3728
+    }
+  },
+  "JordanBatch10": {
+    "file": "JordanBatch10.lean",
+    "lines": 3905,
+    "sha256": "a6a07f300f4e21c3f6120ada1b88de5d4194fec354da578d6048c315b4937d58",
+    "imports": [
+      "JordanBatch01",
+      "JordanBatch08",
+      "JordanBatch09"
+    ],
+    "originals": {
+      "Schoenflies.PrePolygonArc": 7,
+      "Schoenflies.Graph.K33Closed": 955,
+      "Schoenflies.FaceCyclesLand": 1752,
+      "Schoenflies.Graph.K33Land": 2214,
+      "Schoenflies.OuterChain": 3112
+    }
+  },
+  "JordanBatch11": {
+    "file": "JordanBatch11.lean",
+    "lines": 2693,
+    "sha256": "dca68178758d771991310c4b2eafd8d7e275d5b808e61e45397e90e007864794",
+    "imports": [
+      "JordanBatch02",
+      "JordanBatch03",
+      "JordanBatch05",
+      "JordanBatch06",
+      "JordanBatch10",
+      "Schoenflies.SegmentCut",
+      "Schoenflies.SegmentOrder"
+    ],
+    "originals": {
+      "Schoenflies.JordanSeparates": 11,
+      "Schoenflies.CrosscutExists": 675,
+      "Schoenflies.CrosscutEncloses": 1171,
+      "Schoenflies.Jordan": 1728,
+      "Schoenflies.OuterChainClosed": 2635
+    }
+  },
+  "JordanBatch12": {
+    "file": "JordanBatch12.lean",
+    "lines": 4325,
+    "sha256": "6450fcb7054f60dfade0e451b8e245c89fc8562cf7b3cb2e1b50bbd88e876586",
+    "imports": [
+      "JordanBatch01",
+      "JordanBatch02",
+      "JordanBatch03",
+      "JordanBatch05",
+      "JordanBatch06",
+      "JordanBatch07",
+      "JordanBatch11",
+      "Mathlib.Geometry.Euclidean.Inversion.Basic"
+    ],
+    "originals": {
+      "Schoenflies.InitialPair": 12,
+      "Schoenflies.Inversion": 1930,
+      "Schoenflies.ArcComplement": 2608,
+      "Schoenflies.LimitMap": 3392
+    }
+  },
+  "JordanBatch13": {
+    "file": "JordanBatch13.lean",
+    "lines": 4093,
+    "sha256": "63d23f0afbd9c67e7900e4a848b221e6f0b9ff74fed0191d6096914ce83cb126",
+    "imports": [
+      "JordanBatch04",
+      "JordanBatch05",
+      "JordanBatch09",
+      "JordanBatch11",
+      "JordanBatch12"
+    ],
+    "originals": {
+      "Schoenflies.SquareCycle": 9,
+      "Schoenflies.JordanClosed": 1066,
+      "Schoenflies.SquareMeshClosed": 1157,
+      "Schoenflies.CellulationInvariants": 2379,
+      "Schoenflies.InitialPairFixed": 3240
+    }
+  },
+  "JordanBatch14": {
+    "file": "JordanBatch14.lean",
+    "lines": 4299,
+    "sha256": "4581c7441b543a1a6b770d236365ecb7dda5eb5cde2f722a1c6322ff2c748be8",
+    "imports": [
+      "JordanBatch01",
+      "JordanBatch02",
+      "JordanBatch06",
+      "JordanBatch07",
+      "JordanBatch09",
+      "JordanBatch12",
+      "JordanBatch13",
+      "Schoenflies.Graph.Drawing",
+      "Schoenflies.Topology"
+    ],
+    "originals": {
+      "Schoenflies.BoundaryContinuity": 13,
+      "Schoenflies.Endgame": 619,
+      "Schoenflies.Windows": 1140,
+      "Schoenflies.BoundaryCyclesGenerated": 1443,
+      "Schoenflies.RealizeSplit": 2183,
+      "Schoenflies.RealizeSubdiv": 3245
+    }
+  },
+  "JordanBatch15": {
+    "file": "JordanBatch15.lean",
+    "lines": 4178,
+    "sha256": "9bc35c783f0d16e16591716ec90446c04c2445ada3971920624d8fb62177629d",
+    "imports": [
+      "JordanBatch02",
+      "JordanBatch03",
+      "JordanBatch04",
+      "JordanBatch05",
+      "JordanBatch08",
+      "JordanBatch09",
+      "JordanBatch13",
+      "JordanBatch14"
+    ],
+    "originals": {
+      "Schoenflies.BoundaryContinuity2": 12,
+      "Schoenflies.MatchedSplit": 722,
+      "Schoenflies.RealizeSubdivHomeo": 1235,
+      "Schoenflies.FiniteTransfer": 1464,
+      "Schoenflies.InitialGenerated": 3263
+    }
+  },
+  "JordanBatch16": {
+    "file": "JordanBatch16.lean",
+    "lines": 4222,
+    "sha256": "c3c96830e4b2319b22d5c00a3c795c34e8f7f19086d683ac5e853ba0b49e85fb",
+    "imports": [
+      "JordanBatch03",
+      "JordanBatch08",
+      "JordanBatch11",
+      "JordanBatch13",
+      "JordanBatch15"
+    ],
+    "originals": {
+      "Schoenflies.CommonSubdivision": 9,
+      "Schoenflies.FiniteTransferTarget": 1644,
+      "Schoenflies.InitialOuterCycle": 3557,
+      "Schoenflies.FiniteTransferTargetMesh": 3639,
+      "Schoenflies.StageTransition": 4111
+    }
+  },
+  "JordanBatch17": {
+    "file": "JordanBatch17.lean",
+    "lines": 3664,
+    "sha256": "214140cc12576433058d9d3bb45c1ebf68d67ab32f0bd182473b62787a152820",
+    "imports": [
+      "JordanBatch06",
+      "JordanBatch09",
+      "JordanBatch12",
+      "JordanBatch15",
+      "JordanBatch16",
+      "Mathlib.Topology.Separation.Connected"
+    ],
+    "originals": {
+      "Schoenflies.TargetOverlay": 10,
+      "Schoenflies.StageTower": 1539,
+      "Schoenflies.FreshDenseSelection": 1753,
+      "Schoenflies.QuantitativeStages": 2340,
+      "Schoenflies.SourceOverlay": 2473
+    }
+  },
+  "JordanBatch18": {
+    "file": "JordanBatch18.lean",
+    "lines": 3924,
+    "sha256": "b373d75b2202daebaae3f77c464413dd2d2e4b87388b9b7818ef30e0296afb4c",
+    "imports": [
+      "JordanBatch14",
+      "JordanBatch15",
+      "JordanBatch16",
+      "JordanBatch17"
+    ],
+    "originals": {
+      "Schoenflies.SourceAttachment": 8,
+      "Schoenflies.OverlayExtension": 1607,
+      "Schoenflies.SourceJoining": 1837,
+      "Schoenflies.QuantitativeForwardStages": 3230,
+      "Schoenflies.QuantitativeRecursion": 3529,
+      "Schoenflies.InteriorHomeomorphism": 3800
+    }
+  },
+  "JordanBatch19": {
+    "file": "JordanBatch19.lean",
+    "lines": 990,
+    "sha256": "7e3346ff62c42b52ddd2ba8202e1c481ec570080d29e637e020911cbd703e6c0",
+    "imports": [
+      "JordanBatch18"
+    ],
+    "originals": {
+      "Schoenflies.BoundaryAnchors": 5,
+      "Schoenflies.JordanSchoenflies": 923
+    }
+  },
+  "PublishedJordan": {
+    "file": "PublishedJordan.lean",
+    "lines": 3,
+    "sha256": "7ce62826f215d4306360b74a86bfebedaa3a454060b2b447400ce7cba1b27c8b",
+    "imports": [
+      "JordanBatch19"
+    ],
+    "originals": {}
+  },
+  "Schoenflies.JordanSchoenflies": {
+    "file": "Schoenflies/JordanSchoenflies.lean",
+    "lines": 1,
+    "sha256": "e65083774b25b878a09f9b6fe6bb1bfbb7d6ae768eead3224f64e84607903345",
+    "imports": [
+      "PublishedJordan"
+    ],
+    "originals": {}
+  },
+  "PlaneExtension": {
+    "file": "PlaneExtension.lean",
+    "lines": 37,
+    "sha256": "04b2bbf871fc1e82862e115b53c687d30c38b646318b3c9fb3eff6048f36b27e",
+    "imports": [
+      "PlaneCurve",
+      "Schoenflies.JordanSchoenflies"
+    ],
+    "originals": {
+      "PlaneExtension": 1
+    }
+  },
+  "YoungsCuts": {
+    "file": "YoungsCuts.lean",
+    "lines": 256,
+    "sha256": "2c1468c339e82b1c683d79d3e5993b9c164af3a9fcd80d6b4d9da8dd2babac6d",
+    "imports": [
+      "Ambient"
+    ],
+    "originals": {
+      "YoungsCuts": 1
+    }
+  },
+  "YoungsEuler": {
+    "file": "YoungsEuler.lean",
+    "lines": 81,
+    "sha256": "af32666e74beeb455c457bd44d212eadf2a64a1b16c5fb593f3745ad6ff06a74",
+    "imports": [
+      "YoungsCuts"
+    ],
+    "originals": {
+      "YoungsEuler": 1
+    }
+  },
+  "YoungsForest": {
+    "file": "YoungsForest.lean",
+    "lines": 272,
+    "sha256": "de5251cdcbb7816bcef22e951e081b0ce04b4211791613182135dab27bae0b44",
+    "imports": [
+      "YoungsEuler"
+    ],
+    "originals": {
+      "YoungsForest": 1
+    }
+  },
+  "DualLeaf": {
+    "file": "DualLeaf.lean",
+    "lines": 325,
+    "sha256": "3c6be19964829844ef43bb04777e63cd70e4c921c41c4c04c40ba38a41b42d63",
+    "imports": [
+      "YoungsForest"
+    ],
+    "originals": {
+      "DualLeaf": 1
+    }
+  },
+  "Pattern": {
+    "file": "Pattern.lean",
+    "lines": 37,
+    "sha256": "f13550558b35595a8dc4f114b516d1cfa623bdde9770ac94f5bc6a48a4529199",
+    "imports": [
+      "TopoImports"
+    ],
+    "originals": {
+      "Pattern": 1
+    }
+  },
+  "Links": {
+    "file": "Links.lean",
+    "lines": 207,
+    "sha256": "5ff29d32a383a335b1ac137904e032a35cc0457484f9a0fbd0052f4bc0d59cb3",
+    "imports": [
+      "Pattern"
+    ],
+    "originals": {
+      "Links": 1
+    }
+  },
+  "Quilt": {
+    "file": "Quilt.lean",
+    "lines": 260,
+    "sha256": "10a93d9a19820226813847427cc4ba574b04e32b02f32a02fa9c3da6f22379a7",
+    "imports": [
+      "Links"
+    ],
+    "originals": {
+      "Quilt": 1
+    }
+  },
+  "Wedge": {
+    "file": "Wedge.lean",
+    "lines": 191,
+    "sha256": "c6b2307386286a2259c6af1dceaca133dcd8418c746042b6c3047d45dccb6bac",
+    "imports": [
+      "Quilt",
+      "Polar"
+    ],
+    "originals": {
+      "Wedge": 1
+    }
+  },
+  "FanHomeo": {
+    "file": "FanHomeo.lean",
+    "lines": 107,
+    "sha256": "52f60900b869e669df32dc1332f02f4a48c3a2480bee3181a4d2d320fec61650",
+    "imports": [
+      "TopoImports"
+    ],
+    "originals": {
+      "FanHomeo": 1
+    }
+  },
+  "Atlas": {
+    "file": "Atlas.lean",
+    "lines": 203,
+    "sha256": "be6d9e8173b887ff9698d698efdbcbde32bb62df12682a330eab6460f4a6e424",
+    "imports": [
+      "Wedge",
+      "FanHomeo",
+      "OpenDisk"
+    ],
+    "originals": {
+      "Atlas": 1
+    }
+  },
+  "Skeleton": {
+    "file": "Skeleton.lean",
+    "lines": 209,
+    "sha256": "50e8181107a0e4cb5edad094f164633fc4d03eed71ea466aba001bb86602de4d",
+    "imports": [
+      "Quilt"
+    ],
+    "originals": {
+      "Skeleton": 1
+    }
+  },
+  "Flag": {
+    "file": "Flag.lean",
+    "lines": 304,
+    "sha256": "c28bd628f6dbfd3abd87fc2a8c473e29424265b6debb2c34a5fef0f45bb22223",
+    "imports": [
+      "Links"
+    ],
+    "originals": {
+      "Flag": 1
+    }
+  },
+  "Correspondence": {
+    "file": "Correspondence.lean",
+    "lines": 257,
+    "sha256": "960fe97508eff9a7d1d76152320781f18d8bf711d6349ef40a2b20149abba81b",
+    "imports": [
+      "Atlas",
+      "Skeleton",
+      "Flag"
+    ],
+    "originals": {
+      "Correspondence": 1
+    }
+  },
+  "Connected": {
+    "file": "Connected.lean",
+    "lines": 127,
+    "sha256": "b5864d2a14b75243ee8b96e250cbdbbdaed0704eff9dc5f207d35abd2f1dc44f",
+    "imports": [
+      "Flag",
+      "Quilt"
+    ],
+    "originals": {
+      "Connected": 1
+    }
+  },
+  "CutArcs": {
+    "file": "CutArcs.lean",
+    "lines": 105,
+    "sha256": "032706172c32d1d5b91eaf8e21d48b77d969d2903098dc33df9cd68446cf02f5",
+    "imports": [
+      "Correspondence",
+      "Connected"
+    ],
+    "originals": {
+      "CutArcs": 1
+    }
+  },
+  "SurfaceSpace": {
+    "file": "SurfaceSpace.lean",
+    "lines": 64,
+    "sha256": "82ee03b1ad89fdd80e6efee1e220f4c4ac84ae3aa7f2868a09635aa491236d85",
+    "imports": [
+      "Atlas",
+      "Connected"
+    ],
+    "originals": {
+      "SurfaceSpace": 1
+    }
+  },
+  "Orientation": {
+    "file": "Orientation.lean",
+    "lines": 189,
+    "sha256": "241112418454e7b05021956f2be8d355626ca148d12eb136611db68540d37a4e",
+    "imports": [
+      "SurfaceSpace"
+    ],
+    "originals": {
+      "Orientation": 1
+    }
+  },
+  "ListMap": {
+    "file": "ListMap.lean",
+    "lines": 126,
+    "sha256": "ff74adf58b0cb73682f51d9f0f0c9e34d4aeffd414ef01aacef516490ffad144",
+    "imports": [
+      "Flag"
+    ],
+    "originals": {
+      "ListMap": 1
+    }
+  },
+  "GridGraph": {
+    "file": "GridGraph.lean",
+    "lines": 134,
+    "sha256": "cfbfc72fd4c17c763a9d8dc99d00be85ed4a847a8f6629a4f20d77fa3bdf1a4c",
+    "imports": [
+      "Flag",
+      "Skeleton",
+      "Connected"
+    ],
+    "originals": {
+      "GridGraph": 1
+    }
+  },
+  "GridLines": {
+    "file": "GridLines.lean",
+    "lines": 252,
+    "sha256": "b31191fd2aad44020e5c559e182c3fdf36fc9669afde0f32239c244b7f09f48b",
+    "imports": [
+      "GridGraph"
+    ],
+    "originals": {
+      "GridLines": 1
+    }
+  },
+  "CellCount": {
+    "file": "CellCount.lean",
+    "lines": 181,
+    "sha256": "f73fffc1e4750bf93c2f45a3180657e12a4f1482d43104210ccf389e41d94fba",
+    "imports": [
+      "Correspondence",
+      "GridGraph",
+      "Mathlib.Data.Set.Card"
+    ],
+    "originals": {
+      "CellCount": 1
+    }
+  },
+  "Unlabelled": {
+    "file": "Unlabelled.lean",
+    "lines": 253,
+    "sha256": "360fb26e95418cbd74fa7091a22c836fbedb6c92f614fd616bd75b2db67cc20b",
+    "imports": [
+      "Flag",
+      "Atlas"
+    ],
+    "originals": {
+      "Unlabelled": 1
+    }
+  },
+  "TopologicalGenus": {
+    "file": "TopologicalGenus.lean",
+    "lines": 321,
+    "sha256": "93d4627bf20f84fc81bcc3b5ee68b6c13d303dcad24b3717cfb358490bd5a89b",
+    "imports": [
+      "CutArcs",
+      "Orientation",
+      "ListMap",
+      "GridLines",
+      "CellCount",
+      "YoungsForest",
+      "Unlabelled"
+    ],
+    "originals": {
+      "TopologicalGenus": 1
+    }
+  },
+  "GeometricInput": {
+    "file": "GeometricInput.lean",
+    "lines": 266,
+    "sha256": "b31b72c82a9169fbb6812e689979da4d3ce7e446a73b2e3c9f422d0d58c6681c",
+    "imports": [
+      "TopologicalGenus"
+    ],
+    "originals": {
+      "GeometricInput": 1
+    }
+  },
+  "Results": {
+    "file": "Results.lean",
+    "lines": 105,
+    "sha256": "7f3459cbd968df9a3170879b4fe24536248880c454e27638520642c3cc089781",
+    "imports": [
+      "GeometricInput"
+    ],
+    "originals": {
+      "Results": 1
+    }
+  },
+  "Local01": {
+    "file": "Local01.lean",
+    "lines": 3500,
+    "sha256": "10615dd7c9ce7030a772025b3c4b4f406c7bd8964a3911bb555eaef1f68b77d6",
+    "imports": [
+      "DualLeaf",
+      "Mathlib.LinearAlgebra.Dimension.Constructions",
+      "Mathlib.LinearAlgebra.Dual.Lemmas",
+      "Mathlib.LinearAlgebra.FiniteDimensional.Lemmas",
+      "Mathlib.Tactic.Abel",
+      "Results"
+    ],
+    "originals": {
+      "YoungsTop": 10,
+      "PatchRegion": 219,
+      "SideCompression": 338,
+      "LocalPeriods": 639,
+      "TilePeriods": 925,
+      "EulerInvariant": 1336,
+      "PolygonDisk": 1535,
+      "Rectangle": 1865,
+      "LeafChart": 2265,
+      "RegionTransport": 2438,
+      "LeafAbsorption": 2516,
+      "ForestReach": 2911,
+      "PolygonGenus": 3212,
+      "RankMinimum": 3426
+    }
+  },
+  "RootOrder": {
+    "file": "RootOrder.lean",
+    "lines": 196,
+    "sha256": "61cf388275b66e4e1074078de52aae6d25cfc0f05ad68cad95730dafc94abcfd",
+    "imports": [
+      "YoungsForest"
+    ],
+    "originals": {
+      "RootOrder": 1
+    }
+  },
+  "Local02": {
+    "file": "Local02.lean",
+    "lines": 3096,
+    "sha256": "430604d9c82a86f46315ea97d467bfebb35f75ccf9bffd5c397c029a9d8aa9e0",
+    "imports": [
+      "Local01",
+      "RootOrder"
+    ],
+    "originals": {
+      "YoungsCompletion": 6,
+      "CutSelection": 144,
+      "CollapseMap": 426,
+      "RadialSlit": 618,
+      "YoungsTiled": 1011,
+      "ActualFaces": 1227,
+      "ArcCharts": 1402,
+      "Subcomplex": 1613,
+      "SubcomplexCuts": 1859,
+      "SphereCheck": 1941,
+      "Bridge": 2303,
+      "AllGraphs": 2518,
+      "LocalStars": 2750
+    }
+  },
+  "Local03": {
+    "file": "Local03.lean",
+    "lines": 3470,
+    "sha256": "b0e5eaacec8de56d4e458bc6e7bd3b8d949135a90afc7996c62c9184673d2c36",
+    "imports": [
+      "BoundaryStatement",
+      "Local02"
+    ],
+    "originals": {
+      "StarExit": 6,
+      "StarInduction": 549,
+      "DoubleDisk": 663,
+      "JordanRim": 711,
+      "HalfDisks": 942,
+      "RimMotion": 1149,
+      "RimEndpoints": 1487,
+      "NoRetraction": 1554,
+      "Angle": 1736,
+      "Cone": 1968,
+      "SectorExtend": 2100,
+      "Crosscut": 2296,
+      "TriangleDisk": 2428,
+      "SchemaCore": 2621,
+      "TriangleCross": 2805,
+      "DoubleCover": 3037,
+      "ArmLift": 3224
+    }
+  },
+  "Local04": {
+    "file": "Local04.lean",
+    "lines": 3436,
+    "sha256": "7bf93ed3ee262a6b65da43fe909d4ce544185f37d8bbf4ecca06a9f539cdc206",
+    "imports": [
+      "Local02",
+      "Local03"
+    ],
+    "originals": {
+      "OddExtension": 6,
+      "Chambers": 352,
+      "CutRule": 633,
+      "WordMoves": 818,
+      "Normalize": 842,
+      "Rotate": 1059,
+      "MergeFaces": 1286,
+      "StandardWord": 1511,
+      "FoldDisk": 1765,
+      "Realize": 1999,
+      "DiskCut": 2116,
+      "SurfaceClassification": 2453,
+      "Frame": 2532,
+      "FaceModel": 2572,
+      "Pinch": 2913,
+      "Filling": 3082,
+      "RelativeFilling": 3226,
+      "Insert": 3285
+    }
+  },
+  "Local05": {
+    "file": "Local05.lean",
+    "lines": 1316,
+    "sha256": "74ecc5ed048f8e49c10a3574c24925f2216d571f1d89b9678fe7f7410afff5ff",
+    "imports": [
+      "Local02",
+      "Local03",
+      "Local04"
+    ],
+    "originals": {
+      "ExtractFrame": 7,
+      "NetworkInduction": 215,
+      "OneArc": 322,
+      "RelativeReduction": 385,
+      "JordanReduction": 458,
+      "StarCover": 556,
+      "ChopNetwork": 638,
+      "LinearArc": 796,
+      "SpokeTrace": 883,
+      "Oscillation": 1022,
+      "Classification": 1156
+    }
+  },
+  "Relative01": {
+    "file": "Relative01.lean",
+    "lines": 3526,
+    "sha256": "b95dc83d469c9d01fdb53871bfcae7eda8bbaf541f80c8ccdf6e3ad25f24cdd7",
+    "imports": [
+      "Local05"
+    ],
+    "originals": {
+      "MosaicBase": 5,
+      "Replacement": 149,
+      "Substitute": 187,
+      "MosaicFilling": 267,
+      "FaceLift": 414,
+      "ProperCut": 559,
+      "ChordPatch": 739,
+      "PointMotion": 954,
+      "SlitPatch": 1133,
+      "ArcAttachment": 1472,
+      "PortSplit": 1637,
+      "RefineEdges": 1763,
+      "Tether": 2191,
+      "OrderArcs": 2300,
+      "ExtendEdges": 2393,
+      "InitialTiles": 2579,
+      "GoodArc": 2773,
+      "SpiralArc": 2962,
+      "MoveChord": 3095,
+      "EdgeBand": 3262
+    }
+  },
+  "Relative02": {
+    "file": "Relative02.lean",
+    "lines": 338,
+    "sha256": "61e9f83dbb04702e32adcdc49ecfe469cf5eb1acb953406e64ede97286a064e4",
+    "imports": [
+      "Relative01"
+    ],
+    "originals": {
+      "Position": 5,
+      "Triangulate": 283
+    }
+  },
+  "FullYoungs": {
+    "file": "FullYoungs.lean",
+    "lines": 98,
+    "sha256": "230db411596c6a47ada290b563806724727ad72c9829dfbfbf2cc973b733e8ae",
+    "imports": [
+      "PlaneExtension",
+      "Relative02"
+    ],
+    "originals": {
+      "FullYoungs": 1
+    }
+  },
+  "EdgeIntervals": {
+    "file": "EdgeIntervals.lean",
+    "lines": 681,
+    "sha256": "917563268e84cdcd9486c2de6e9c1c79105eeb8fbc8474cf1affc7f8520d7aab",
+    "imports": [
+      "FullYoungs"
+    ],
+    "originals": {
+      "EdgeIntervals": 1
+    }
+  },
+  "CollapseChains": {
+    "file": "CollapseChains.lean",
+    "lines": 368,
+    "sha256": "d33f06a930f2179599481e5629c891f94a5ddb0b00d6abe50ab830209ffd4e7b",
+    "imports": [
+      "EdgeIntervals"
+    ],
+    "originals": {
+      "CollapseChains": 1
+    }
+  },
+  "GridRecovery": {
+    "file": "GridRecovery.lean",
+    "lines": 320,
+    "sha256": "4eb7944158598c4b4b6f3e74487de0b51ba74d25f439110b0561eaa745e6679c",
+    "imports": [
+      "CollapseChains"
+    ],
+    "originals": {
+      "GridRecovery": 1
+    }
+  },
+  "GridConjecture": {
+    "file": "GridConjecture.lean",
+    "lines": 261,
+    "sha256": "d68e2de836f920070781f1695d5d418dd1d8a04b99adea5912fbb23002d2db0f",
+    "imports": [
+      "GridRecovery"
+    ],
+    "originals": {
+      "GridConjecture": 1
+    }
+  },
+  "MinimumEmbedding": {
+    "file": "MinimumEmbedding.lean",
+    "lines": 71,
+    "sha256": "268fa52e0da758636f36e6fad38d2d118ab05ca5be63b3355d60b802af731fa4",
+    "imports": [
+      "GridConjecture"
+    ],
+    "originals": {
+      "MinimumEmbedding": 1
+    }
+  }
+}

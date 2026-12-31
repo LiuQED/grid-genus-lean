@@ -1,0 +1,56 @@
+[
+  {
+    "name": "mathlib",
+    "rev": "905b95818eb32af7874a58b427f50c1711a5e96c",
+    "repo": "leanprover-community/mathlib4",
+    "zip_hash": "fbfd1dc7cb7762c3661722f7632f66418f07e0ddc644626796026c1458acc416"
+  },
+  {
+    "name": "plausible",
+    "rev": "e12c1910fe855cbfc38803cd4e55543906d5fa62",
+    "repo": "leanprover-community/plausible",
+    "zip_hash": "277aa5b360abd208c62d346912bf4ad21b152140d9ea308ed26c427c69b51271"
+  },
+  {
+    "name": "LeanSearchClient",
+    "rev": "c5d5b8fe6e5158def25cd28eb94e4141ad97c843",
+    "repo": "leanprover-community/LeanSearchClient",
+    "zip_hash": "2959d2d0a18ba246d0b4e5fe82f9234becc507e633fbdf847ef1a8016eb370a2"
+  },
+  {
+    "name": "importGraph",
+    "rev": "7e9612bf0b9ee66db3cb5b9988a35afc706f5a12",
+    "repo": "leanprover-community/import-graph",
+    "zip_hash": "bdaca0890997b8aa30ec63b1f2f9c05e97982af221c6d5eb1e26e29c60df7100"
+  },
+  {
+    "name": "proofwidgets",
+    "rev": "6e311e2a844da9b2cc3971187df2fe0066947b93",
+    "repo": "leanprover-community/ProofWidgets4",
+    "zip_hash": "945285083982dfbb33706eb700e9b41b26e13eeff0fd47edaa5f7a668fa747bb"
+  },
+  {
+    "name": "aesop",
+    "rev": "a7dbf0c63b694e47f425f3dcddbc0e178bb432d3",
+    "repo": "leanprover-community/aesop",
+    "zip_hash": "5d65e4e5080b4657cfb90bb39c92479da72a97fd1c5e48168bcb9b8745368d6d"
+  },
+  {
+    "name": "Qq",
+    "rev": "38d591e778f100aec9762bb582f9c7f55f50e9dc",
+    "repo": "leanprover-community/quote4",
+    "zip_hash": "688d168f1ca6e27da5b653f46e71bb1375abff14a9ab07e02b0a6ca38eab7aaa"
+  },
+  {
+    "name": "batteries",
+    "rev": "023ce7d62a0531e22a5331e20b587817a80d49ff",
+    "repo": "leanprover-community/batteries",
+    "zip_hash": "d2347d8bc12faa71239faf81b9a18c3bbd5a020a0c13d5dd659a4dbb768566c2"
+  },
+  {
+    "name": "Cli",
+    "rev": "88679d088c9720c27ebdf2ba4dafe17341747f94",
+    "repo": "leanprover/lean4-cli",
+    "zip_hash": "0e5f23f5e94b4932b2001fcd6052b8bedcc599992c4899b865d4e90ca6b06985"
+  }
+]

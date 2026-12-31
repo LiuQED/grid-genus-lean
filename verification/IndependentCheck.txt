@@ -1,0 +1,24 @@
+IndependentCheck.minimum (x y z : ℕ) (hx : 1 ≤ x) (hy : 1 ≤ y) (hz : 1 ≤ z) (ev : x % 2 = 0 ∨ y % 2 = 0 ∨ z % 2 = 0) :
+  ∃ g, IsLeast (reaches x y z) g ∧ 4 * g + corr x y z = x * y * z
+IndependentCheck.recurrences :
+  ∃ g,
+    ∀ (x y z : ℕ),
+      1 ≤ x →
+        1 ≤ y →
+          1 ≤ z →
+            IsLeast (reaches x y z) (g x y z) ∧
+              (x % 2 = 1 → y % 2 = 1 → z % 2 = 0 → 4 * (g x y z + 1) = 4 * g x y (z - 1) + (x + 1) * (y + 1)) ∧
+                (x % 2 = 1 → y % 2 = 0 → z % 2 = 0 → 4 * (g x y z + 1) = 4 * g x (y - 1) (z - 1) + (x + 1) * (y + z)) ∧
+                  (x % 2 = 0 →
+                    y % 2 = 0 → z % 2 = 0 → 4 * (g x y z + 1) = 4 * g (x - 1) (y - 1) (z - 1) + (x * y + x * z + y * z))
+'IndependentCheck.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndependentCheck.recurrences' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndependentCheck.thinWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndependentCheck.caseOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndependentCheck.permuted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndependentCheck.caseTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndependentCheck.caseThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndependentCheck.thinBox' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndependentCheck.smallPlanar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndependentCheck.box778' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndependentCheck.excludes62' depends on axioms: [propext, Classical.choice, Quot.sound]

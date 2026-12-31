@@ -1,0 +1,68 @@
+SOURCE PASS 127 modules
+Lean (version 4.32.2, x86_64-w64-windows-gnu, commit f3b06c705e6c85f5314019d5d3baab0fec5b580c, Release)
+Logs: Audit.log and Replay.log copied to records/audit.txt and records/kernel.txt
+OBJECT HASH PASS 127
+AXIOM PASS 39 declarations
+Expanded statement checks passed. Starting kernel replay.
+KERNEL REPLAY PASS  GridGenus.Top.youngs_from_linear
+Checking Conjecture 1
+REACHED Schoenflies.jordan_schoenflies_of_homeomorph
+REACHED GridGenus.Top.DiskStar.planeSchoenflies
+REACHED GridGenus.Top.insertLinear
+REACHED GridGenus.Top.relativeTriangulation
+REACHED GridGenus.Top.finiteGraphTriangulation
+REACHED GridGenus.Top.Tiling.exists_genus
+REACHED GridGenus.Top.Polygon.HasGenus.euler
+REACHED GridGenus.Top.Polygon.euler_genus_iff
+REACHED GridGenus.Top.upper_continuous
+REACHED GridGenus.Top.Suppression.branch
+REACHED GridGenus.Top.Suppression.chain
+REACHED GridGenus.Top.Suppression.Chain.faces
+REACHED GridGenus.Top.Suppression.Chain.counts
+REACHED GridGenus.Top.Suppression.suppress_counts
+REACHED GridGenus.Top.Suppression.suppress_deficit
+REACHED GridGenus.Top.Suppression.restriction_le
+REACHED GridGenus.Top.Suppression.recover
+REACHED GridGenus.Top.Suppression.recover_embedding
+REACHED GridGenus.Top.grid_lower
+REACHED GridGenus.Top.grid_attained
+REACHED GridGenus.Top.grid_least
+REACHED GridGenus.grid_genus
+REACHED GridGenus.Surface.prop3_one
+REACHED GridGenus.Surface.prop3_two
+REACHED GridGenus.Surface.prop3_three
+REACHED GridGenus.Top.MillichapSalinas.one_even
+REACHED GridGenus.Top.MillichapSalinas.two_even
+REACHED GridGenus.Top.MillichapSalinas.three_even
+DEPENDENCY PASS  roots=1  constants=41717  axioms=[Quot.sound, Classical.choice, propext]
+Checking the value, lower bound, witness and cellularity
+REACHED GridGenus.Top.grid_lower
+REACHED GridGenus.Top.grid_attained
+REACHED GridGenus.Top.grid_minimum_cellular
+REACHED GridGenus.Top.classicalYoungsCuts
+DEPENDENCY PASS  roots=1  constants=42115  axioms=[Quot.sound, Classical.choice, propext]
+Checking the minimum among continuous injections
+REACHED GridGenus.Top.MillichapSalinas.all_orders
+REACHED GridGenus.Top.MillichapSalinas.least
+REACHED GridGenus.Top.MillichapSalinas.continuous_embedding
+REACHED GridGenus.Top.Suppression.recover_embedding
+REACHED GridGenus.Top.grid_attained
+DEPENDENCY PASS  roots=1  constants=41690  axioms=[Quot.sound, Classical.choice, propext]
+Checking minimality at the stated value
+REACHED GridGenus.Top.grid_lower
+REACHED GridGenus.Top.grid_minimum_cellular
+REACHED GridGenus.Top.MillichapSalinas.continuous_embedding
+REACHED GridGenus.Top.MillichapSalinas.all_orders
+DEPENDENCY PASS  roots=1  constants=42169  axioms=[Quot.sound, Classical.choice, propext]
+Checking Youngs
+REACHED Schoenflies.jordan_schoenflies_of_homeomorph
+REACHED GridGenus.Top.DiskStar.planeSchoenflies
+REACHED GridGenus.Top.insertLinear
+REACHED GridGenus.Top.relativeTriangulation
+REACHED GridGenus.Top.polygonClassification
+DEPENDENCY PASS  roots=1  constants=40698  axioms=[Quot.sound, Classical.choice, propext]
+DEPENDENCY PASS  roots=14139  constants=47204  axioms=[Quot.sound, Classical.choice, propext]
+Modules 127; safe additions 14139; theorem declarations incl. generated 10915
+Compiler support (unsafe or partial) excluded by Lean.Replay: 16
+KERNEL REPLAY PASS  GridGenus.Top.MillichapSalinas.conjecture_one
+PASS in 153.6s

@@ -1,0 +1,393 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{xcolor}
+\definecolor{deep}{RGB}{18,65,78}
+\definecolor{teal}{RGB}{0,107,108}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=deep,citecolor=teal]{hyperref}
+\hypersetup{pdftitle={Odd lines and the orientable genus of three-dimensional grids},pdfauthor={Grid genus project},pdfsubject={Public research draft, AI-generated, awaiting peer review}}
+\setlength{\textwidth}{6.15in}
+\setlength{\oddsidemargin}{.175in}
+\setlength{\textheight}{9in}
+\setlength{\topmargin}{-.55in}
+\setlength{\parindent}{1.15em}
+\setlength{\parskip}{3.5pt}
+\setlength{\emergencystretch}{1em}
+\newcommand{\hdr}[1]{\noindent{\color{teal}\large\bfseries #1}\par\smallskip}
+\newcommand{\claim}[1]{\smallskip\noindent\textbf{#1.}\enspace}
+\newcommand{\fin}{\hfill$\square$}
+\newcommand{\grid}{G(A,B,C)}
+\begin{document}
+\noindent{\footnotesize\color{teal}\bfseries TOPOLOGICAL GRAPH THEORY \hfill PUBLIC RESEARCH DRAFT \quad 31 DEC 2026}
+\par\smallskip\hrule\bigskip
+{\noindent\color{deep}\LARGE\bfseries Odd lines and the orientable genus\\[2pt] of three-dimensional grids\par}
+\smallskip
+\noindent{\small\color{teal}\href{https://github.com/hajimi-manbo/grid-genus-lean}{Lean source and audit records} \hfill AI-generated draft for independent review}\par
+\medskip
+\noindent\textit{Abstract.}
+Millichap and Salinas conjectured that their upper bound for the genus of a
+three-dimensional rectangular grid is sharp. We give a parity argument for
+the matching lower bound. With at least three layers, a facial walk of
+length $n$ can have odd incidence
+with at most $n-4$ of a specified family of lines. This yields the requisite
+face excess to within six, whereas a handle changes that excess by eight.
+The proof allows repeated vertices on a face. The previously known
+two-layer case is treated separately.
+\bigskip
+
+\hdr{1. The formula}
+Let $\grid=P_A\square P_B\square P_C$, where $P_d$ has $d$ vertices
+numbered from $0$ to $d-1$ and $A,B,C\ge2$. Thus our parameters are one
+larger than the edge parameters in~\cite{ms}. Write $\gamma$ for minimum
+genus on a closed connected orientable surface. Set
+$H=ABC-AB-AC-BC$.
+
+\claim{Theorem} The following values give $4\gamma(\grid)$, up to permuting
+coordinates.
+\[
+\begin{array}{ll}
+H+4 & A,B,C\text{ even},\\[2pt]
+(A-1)(BC-B-C) & A\text{ odd and }B,C\text{ even},\\[2pt]
+(A-1)(B-1)(C-1) & A,B\text{ odd, with } C\text{ arbitrary}.
+\end{array}                                                    \tag{1}
+\]
+Call the proposed genus $u$. It is integral in all three cases. The first
+case is classical~\cite{white}. The other two expressions expand the
+upper bounds in Proposition 3 of~\cite{ms}. With the convention explained
+in Appendix B, this gives the equalities in Conjecture 1 of that version.
+
+For the lower bound we may assume a cellular embedding. Indeed, thicken
+the connected graph and cap its boundary circles. The resulting orientable
+surface has genus no larger than that of the original one. Every face is
+read as a cyclic walk, with all occurrences counted. The walk cannot reverse
+an edge immediately, even at its closing point, since the local rotation is
+a single cycle of degree at least three. Bipartiteness and simplicity thus
+give even face lengths at least four.
+
+Write $V,E,F$ for the vertex, edge and face counts and $g$ for the genus.
+Here $V=ABC$, $E=3ABC-AB-AC-BC$ and $E-2V=H$. Euler's formula gives
+\[
+ D=\sum_f (|f|-4)=2E-4F=8g-8-2H.                            \tag{2}
+\]
+In particular $D\ge0$, proving the first lower bound. For fixed dimensions
+it suffices to show $D>8u-8-2H-8$.
+
+\newpage
+\hdr{2. Odd incidences on the boundary}
+Assume $A$ is odd, $C\ge3$, and $B$ even implies $C$ even.
+Call the planes $z=0,C-1$ the \emph{caps}. At a visit to either cap record
+two labels if both incident steps stay in that plane. The labels specify
+the row $(z,y)$ parallel to $x$ and the column $(z,x)$ parallel to $y$. Use
+separate labels for the two directions. Include the outside rows and
+columns for now.
+
+There is one further type of label. At a visit to $y=0$ or $y=B-1$,
+record the side line $(y,z)$ parallel to $x$ if both incident steps stay
+in that side plane and
+\[
+                          2\le z\le C-3.                     \tag{3}
+\]
+The side labels are disjoint from the cap labels. The interval in (3)
+may be empty. Each occurrence is tested, even when the walk has visited
+the same vertex before.
+
+For a walk $W$, let $s(W)$ be the number of labels recorded an odd number
+of times. When several lists of labels are merged, their combined score is
+at most the sum of their individual scores, since parity is taken separately
+for each label.
+
+\claim{Planar observation} In a coordinate plane, suppose every position
+of a cyclically non-backtracking closed grid walk of length $n>0$ records
+both its row and its column. Its score is at most $n-4$.
+
+\noindent\textit{Proof.}
+Each attained value of either coordinate occurs at least twice. A unique
+extreme would force an immediate reversal. A unique intermediate value
+would leave a path from a smaller to a larger value avoiding it. Thus each
+odd multiplicity is at least three. The number of odd values in each
+direction is even, since $n$ is even. For $n\ge12$ the bound follows
+from $2n/3\le n-4$. For $n=8,10$ each direction contributes at most two,
+and for $n=4$ neither contributes. If $n=6$ and both directions contribute
+two, each coordinate takes exactly two values. The walk would be confined
+to a unit square. A non-backtracking closed walk there has length divisible
+by four.\fin
+
+\claim{Local lemma} For any cyclically non-backtracking closed walk $W$
+of positive length $n$ in the box, the cap and side labels together satisfy
+\[
+                             s(W)\le n-4.                    \tag{4}
+\]
+
+\noindent\textit{Proof.}
+If $W$ stays in a cap, use the planar observation. If it avoids both caps
+and stays in a side plane, delete unneeded labels from that observation.
+Suppose it avoids the caps but does not stay in a single side plane. Break
+its visits to the side planes into maximal runs, each on one fixed side.
+Every such run has at least two positions, since a boundary vertex has only
+one neighbour off its plane. Neither endpoint records a side label. Two
+runs therefore lose at least four positions. With just one run, at least
+two positions lie off that side, since a single intervening vertex would
+force reversal. Zero runs give zero score. This also covers $B=2$, when
+runs on opposite sides may be adjacent.
+
+\newpage
+\hdr{3. Excursions from the caps}
+It remains to consider a walk that visits a cap and also leaves it.
+Take the maximal runs on the caps in cyclic order. A run on one cap with
+$q$ positions has $q\ge2$. Only its $q-2$ internal positions give labels.
+If this set is nonempty, the first position gives two labels and each
+successive one introduces at most one new label, since consecutive points
+share a row or column. A run scores at most $q-1$. For $q=2$ it scores zero.
+
+There is at least one intervening position between consecutive runs, as
+$C\ge3$. The first such position has height $1$ or $C-2$ and cannot
+give a side label. Each run together with its following gap therefore
+loses at least two units relative to its length. Two or more runs suffice.
+
+Suppose there is just one run, of size $q$, and put $w=n-q$.
+The gap returns to the same cap, so $w\ge2$. Its first and last positions
+give no labels. When $w=2$, the cap score is even, since every internal
+cap position records two labels. As $q$ is even, this improves $q-1$
+to $q-2=n-4$.
+
+For $w\ge3$, the remaining $w-2$ positions give at most $w-3$ odd side
+labels. To see this, assume all of them give labels. Measure height from
+the visited cap. The first and last of these positions must both have
+height two. If there is only one, its preceding and following vertices
+are the same height-one neighbour, a reversal. Otherwise all these
+positions lie on one and the same side, since a marked visit permits no
+step in the $y$ direction. The first and last labels coincide. This
+repetition prevents all $w-2$ labels from contributing separately. Hence
+$s(W)\le(q-1)+(w-3)=n-4$.\fin
+
+\medskip
+\hdr{4. Summing over the embedding}
+On a boundary plane a vertex $v$ has exactly one edge normal to the plane.
+Of the $\deg(v)$ corners in its rotation, exactly two use this edge. Thus
+$\deg(v)-2$ visits have both steps in the plane, summed over all faces.
+
+Fix a cap row at an interior value of $y$. If $d_x(v)$ counts neighbours
+in the $x$ direction, then $\deg(v)-2=d_x(v)+1$ there. Its label therefore
+occurs in total
+\[
+                       2(A-1)+A=3A-2                           \tag{5}
+\]
+times. This is odd. The same count holds for every selected side line in
+(3). If $B$ is odd, the cap columns at interior $x$ have the analogous
+odd count $3B-2$. Each of these lines must have odd incidence with at
+least one face. Hence, with $b=1$ for odd $B$ and $b=0$ otherwise,
+\[
+ D\ \ge\ \sum_f s(f)\ \ge\
+ M=2(B-2)+2b(A-2)+2\max(C-4,0).                              \tag{6}
+\]
+
+\newpage
+\hdr{5. Rounding and the thin boxes}
+Write $D_*=8u-8-2H$. If $A$ alone is odd, $D_*=2(B+C-4)$.
+We may put the larger even order last. If $C\ge3$, then $M\ge D_*-4$.
+Otherwise $B=C=2$ and $D_*=0$. If $A,B$ are odd and $C\ge3$,
+$D_*=2(A+B+C-5)$ and $M\ge D_*-6$. In all these cases (2) gives
+$8(g-u)=D-D_*>-8$ and therefore $g\ge u$.
+
+The remaining case $A=2a+1$, $B=2b+1$, $C=2$ is Theorem 3 of~\cite{ms}.
+For completeness, in the $yz$ section take, for $0\le j<b$, a star
+centred at $(2j+1,j\bmod 2)$ with its two $y$ neighbours and its other
+$z$ neighbour as leaves. These stars are vertex-disjoint because consecutive
+stars use different layers on their common row. Retain the product of
+each star with $P_A$. At each even $x$, contract that whole star to one
+vertex. For each odd $x$ we now have a $K_{3,3}$ subgraph. Its two
+parts consist of the three leaves and the set comprising the centre and
+the two neighbouring contracted vertices. Delete the extra centre-to-end
+edges. Adjacent copies in the same strip share just one cut vertex.
+Different strips are disjoint. Block additivity of orientable genus~\cite{bhky} and nonplanarity of
+$K_{3,3}$ give genus at least $ab=u$. This proves every lower bound.
+
+\medskip
+\hdr{6. A matching construction}
+We describe the known upper bound~\cite{ms} in a form that also produces
+rotation systems. Split each coordinate into consecutive pairs from zero,
+leaving one last point for every odd order. The paired core consists of
+$k_1 k_2 k_3$ disjoint eight-vertex blocks, where $k_i$ is half the
+corresponding order rounded down. Place the graph of each cube on a sphere,
+with its six squares as faces.
+
+For every adjacent pair of blocks, join their facing squares by a tube
+carrying the four matching edges. More precisely, remove a small open
+disk in each face and draw the four edges through the resulting annuli
+and cylinder in cyclic order. Thus even when two chosen faces share an
+edge or vertex, the holes are disjoint. Each tube replaces two faces by
+four quadrangles. The surface stays orientable because the matched squares
+are oppositely oriented under translation.
+
+With all orders even this finishes the construction. Otherwise the leftover
+vertices form the union of the positive outer sheets in the odd directions,
+with their grid edges. The sheets are one, two or three faces of a box
+meeting at a common corner. Their union is a disk, and adding one more
+disk on its perimeter gives a sphere. Orient the sheet squares inward.
+For every odd direction, each block on that positive boundary has a
+corresponding square on the sheet. Attach tubes as before. These squares
+are distinct and supply exactly the remaining edges to the core.
+
+\newpage
+\hdr{7. The perimeter and a check on equality}
+The result is connected. All faces are quadrangular except possibly the
+outside disk of the sheets. With one odd order its boundary length is
+$2(B-1)+2(C-1)$. With two or three odd orders its length is
+$2(A+B+C-3)$, by cancelling the shared sides of the sheets. Without
+sheets there is no exceptional disk. The excess is exactly $D_*$ in
+each case. Equation (2) proves the upper bound and completes (1).\fin
+
+\claim{A restriction on minimum rotations}
+Assume $A$ is odd, $C\ge3$ and $B$ even implies $C$ even.
+For each required line $L$ in (6), let $k_L$ count the faces with odd
+incidence on $L$. Each $k_L$ is positive and odd. In a minimum rotation,
+\[
+  \sum_{L\ {\rm required}}(k_L-1)
+  \ \le\ D_*-M\ \le\ 6.                                      \tag{7}
+\]
+Indeed, $\sum_L k_L\le\sum_f s(f)\le D_*$. Each $k_L>1$ costs at least
+two units in (7), so at most three required lines can have this property.
+
+\claim{The two-layer exception}
+The first inequality of (7) fails in general when $C=2$. In the
+$3\times5\times2$ box, a rotation with 24 squares, one hexagon and two
+octagons has $(V,E,F)=(30,59,27)$, hence genus $2$. It is optimal by
+Section 5. On \emph{each} cap the three required rows, in increasing
+order of $y$, and the column at $x=1$ have counts
+\[
+   (k_1,k_2,k_3,k_{\rm col})=(1,3,1,1).
+\]
+Thus $\sum_L(k_L-1)=4$, whereas $D_*-M=10-8=2$. The face list and a
+Lean proof appear in \texttt{review/ThinWitness.lean}. This example leaves
+the separate bound of six undecided for two layers.
+
+\claim{A numerical example} For orders $7,7,8$ one has $V=392$, $E=1015$
+and $M=28$. Genus $62$ would give $D=26$, which is impossible. The
+construction gives 498 squares and one face of length 38, hence $D=34$
+and genus $63$.
+
+\claim{Why omit the first side rows}
+In the $5$ by $5$ by $4$ box take the cyclic walk
+\[
+ (2,0,0),(2,1,0),(1,1,0),(1,1,1),(1,0,1),(2,0,1).
+\]
+It scores two on the cap. Including the side line at $y=0,z=1$ as well
+would violate (4).
+
+\newpage
+\hdr{Appendix A. The statement and the formal proof}
+\noindent Let $x=A-1$, $y=B-1$, $z=C-1$ be positive integers, at least one
+of them even. Define $c$ to be the unique even length if exactly one
+length is even, and zero otherwise. Write $X$ for the union of the closed
+unit segments of the grid in $\mathbb R^3$. Write $S_g$ for the standard
+closed orientable surface of genus $g$. The formal statement is
+\[
+  \min\{g\in\mathbb N\mid \exists\, f:X\to S_g
+        \text{ continuous and injective}\}=\frac{xyz-c}{4}.
+\]
+In \texttt{MinimumEmbedding.lean}, the declaration
+\texttt{GridGenus.Top.MillichapSalinas.sharp} uses \texttt{IsLeast},
+which includes attainment. The proof also shows that the numerator equals
+four times the minimum. Divisibility is therefore explicit.
+
+\claim{Surface convention}
+The surface is a disk quotient with the inverse edge pairing of a bigon
+when $g=0$ and the word $\prod_{i=1}^g a_i b_i a_i^{-1} b_i^{-1}$ when
+$g>0$. The disk uses the max norm. Its boundary is subdivided at side
+midpoints for the gluing. The result transfers to any space homeomorphic
+to this quotient. Compactness of the grid and the Hausdorff property of
+the surface make a continuous injection an embedding.
+
+\claim{Recovering the rotation}
+The formal proof takes an arbitrary embedding. A finite tiling containing
+the graph allows edges to be split into subarcs. Suppression of the
+auxiliary vertices recovers a rotation on the original grid. Restricting
+to the grid and capping its boundary gives a genus no larger than the
+ambient genus. In the reverse direction a grid rotation is realized by a
+surface with the computed genus. The input to the theorem contains no
+line counts, rotation, cellularity or piecewise linearity assumption.
+
+\claim{Thin grids}
+The formal argument counts cycles under insertion of edges in the strips
+of Section 5. A joining edge between distinct cycles merges them, while
+an edge within one cycle can split it. The orders of the three arms
+force enough merges to charge each block at least one handle. This
+replaces the appeal to block additivity.
+
+\claim{Upper bound}
+On axis $i$, use slot $P_i$ toward the paired point (positive at even
+coordinates, negative at odd ones), and $N_i$ in the opposite direction.
+Use the cyclic order $P_x,N_z,P_y,N_x,P_z,N_y$, omit unavailable slots
+and reverse the order on one vertex colour. The proof bounds the number
+of darts outside squares by the perimeter. This proves the required
+upper bound independently of the geometric tube construction.
+
+\newpage
+\hdr{Appendix B. Comparison and verification notes}
+\noindent\textbf{Parameter conventions.}
+The path lengths in~\cite{ms} count edges. Their first case of
+Proposition 3 has two odd lengths and one even length $e$, and its
+bound gives $4u=xyz-e$. With two or three even lengths the result is
+$4u=xyz$. We read the stray comma in the second case of the preprint
+as a typesetting error and use the subgrid $G(x,y-1,z-1)$, also printed
+in Proposition 6(b) of~\cite{moy}. Write $g(x,y,z)$ for the minimum in Appendix A, also
+allowing three odd lengths. Proposition 3 at equality reads
+\[
+\renewcommand{\arraystretch}{1.18}
+\begin{array}{c|l}
+ (x,y,z)\text{ parity}&4(g(x,y,z)+1)\\ \hline
+ (\mathrm{odd},\mathrm{odd},\mathrm{even}) & 4g(x,y,z-1)+(x+1)(y+1)\\
+ (\mathrm{odd},\mathrm{even},\mathrm{even}) &4g(x,y-1,z-1)+(x+1)(y+z)\\
+ (\mathrm{even},\mathrm{even},\mathrm{even}) & 4g(x-1,y-1,z-1)+xy+xz+yz
+\end{array}
+\]
+Substitution of the first case of (1) on the right gives the two formulas
+above. The preprint already proves the cases $G(x,y,1)$ and $G(x,2,2)$.
+The contribution of this draft is the uniform lower bound.
+
+\claim{A second formulation}
+By Lemma 1 of~\cite{moy}, the Hasse diagram of the subgroup lattice of
+a cyclic group of order $p^x q^y r^z$ for distinct primes $p,q,r$ is
+this grid. The genus formula therefore applies to those diagrams as well.
+This is an immediate interpretation of (1).
+
+\claim{Checks and limitations}
+The proof package targets Lean 4.32.2 and the matching Mathlib release.
+The file \texttt{fresh/IndependentCheck.lean} restates the minimum with
+an explicit grid, side pairing and arithmetic. It still uses the project's
+parametrization of boundary arcs and the proof of \texttt{sharp}.
+The 127-module audit covers the formal development. The arguments in this
+text, including the geometric description of Section 6, require separate
+mathematical review. The assumption $C\ge3$ in (7) is explicit in the
+formal line bound. The two-layer witness is an additional check outside
+the 127 modules.
+
+\claim{Provenance}
+An AI assistant selected the problem, developed the argument, wrote
+the project-specific formalization and drafted this text under user
+direction. The project incorporates the Lean work of Begu\'e~\cite{begue}.
+This public draft has not undergone journal peer review. No priority
+claim is made. The \href{https://github.com/hajimi-manbo/grid-genus-lean}{project repository}
+contains the proof, verification logs and instructions for reproducing the checks.
+
+\begingroup\small
+\begin{thebibliography}{5}
+\bibitem{ms} C. Millichap and F. Salinas, \emph{Embedding Grid Graphs on
+Surfaces}, Graphs Combin. \textbf{38}, 87 (2022).
+\href{https://arxiv.org/abs/2104.12270v2}{arXiv:2104.12270v2},
+Proposition 3, Theorem 3 and Conjecture 1.
+\bibitem{moy} R. A. Moy, \emph{Finite Abelian groups with toroidal subgroup
+lattices}, J. Algebraic Combin. (2025).
+\href{https://doi.org/10.1007/s10801-025-01398-3}{Journal article},
+\href{https://arxiv.org/abs/2406.13202v1}{arXiv:2406.13202v1}.
+\bibitem{white} A. T. White, \emph{The genus of repeated Cartesian products
+of bipartite graphs}, Trans. Amer. Math. Soc. \textbf{151} (1970), 393--404.
+\bibitem{bhky} J. Battle, F. Harary, Y. Kodama and J. W. T. Youngs,
+\emph{Additivity of the genus of a graph}, Bull. Amer. Math. Soc.
+\textbf{68} (1962), 565--568.
+\bibitem{begue} \'A. Begu\'e, \emph{Schoenflies in Lean},
+\href{https://github.com/alonamaloh/schoenflies-lean/tree/05a43d29cde026618777db3d4e4316204ccca237}{source at commit \texttt{05a43d29cde0}}.
+\end{thebibliography}
+\endgroup
+\end{document}

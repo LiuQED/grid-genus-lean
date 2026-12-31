@@ -1,0 +1,11 @@
+SOURCE PASS 127 modules
+Lean (version 4.32.2, x86_64-w64-windows-gnu, commit f3b06c705e6c85f5314019d5d3baab0fec5b580c, Release)
+Verified 122 pinned objects through FullYoungs. Clean output directory for all five new modules.
+EdgeIntervals  Lean exit=0  37.4s  sha256=993af3238d63ed7c8ad518d125d5adcd1380eb50a1daff65a9c5d2ce6b20c79d  matches_replayed_object=True
+CollapseChains  Lean exit=0  37.1s  sha256=c0e60734501244d60b1812d9c6d0eed62ff6dd6ae7be79be4284b337b16fbc31  matches_replayed_object=True
+GridRecovery  Lean exit=0  21.0s  sha256=9ed94a99db00895ffe9d517a7cfdd69f850afa2f30d91aeefdee8cb0fadec03a  matches_replayed_object=True
+AXIOM PASS 36 declarations
+GridConjecture  Lean exit=0  19.3s  sha256=e3af52cf4cd358f3af55de24bb390a71b380c117e79eb307cc44c6a82864a28a  matches_replayed_object=True
+AXIOM PASS 3 declarations
+MinimumEmbedding  Lean exit=0  15.8s  sha256=970674584d22bc024ce93561fe98c3abc56c7f36fa029c333279e7910a30d750  matches_replayed_object=True
+Clean source build PASS 5/5. Byte-identical to replayed objects: 5

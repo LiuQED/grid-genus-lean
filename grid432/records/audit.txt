@@ -1,0 +1,133 @@
+GridGenus.Top.DiskStar.planeSchoenflies : DiskStar.PlaneSchoenflies
+GridGenus.Top.insertLinear : InsertLinear
+GridGenus.Top.relativeTriangulation : RelativeTriangulation
+GridGenus.Top.polygonClassification : PolygonClassification
+GridGenus.Top.fullYoungs : FullYoungsStatement
+GridGenus.Top.youngsEmbedding {D : Type} [Fintype D] [TopologicalSpace D] [DiscreteTopology D] {R : D → D → Prop}
+  {rev : D → D} (eqv : Equivalence R) (inv : Involutive rev) (fixed : ∀ (d : D), rev d ≠ d)
+  [ConnectedSpace (Skeleton.Space R rev)] {Y : Type} [TopologicalSpace Y] {g : ℕ} (hg : Polygon.HasGenus Y g)
+  (f : Skeleton.Space R rev → Y) (hf : IsEmbedding f)
+  (min : ∀ (k : ℕ) (j : Skeleton.Space R rev → Polygon.Surface k), IsEmbedding j → g ≤ k) (s : Y) :
+  s ∈ (range f)ᶜ →
+    IsOpen (connectedComponentIn (range f)ᶜ s) ∧ Nonempty (↑(connectedComponentIn (range f)ᶜ s) ≃ₜ ↑roundDisk)
+'Schoenflies.jordan_schoenflies_of_homeomorph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridGenus.Top.DiskStar.planeSchoenflies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridGenus.Top.insertLinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridGenus.Top.insertRadial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridGenus.Top.relativeTriangulation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridGenus.Top.insertOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridGenus.Top.polygonClassification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridGenus.Top.fullYoungs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridGenus.Top.youngsVerified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridGenus.Top.classicalYoungs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridGenus.Top.finiteGraphTriangulation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridGenus.Top.classicalYoungsCuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridGenus.Top.lowerFiniteGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridGenus.Top.youngsEmbedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+def GridGenus.Top.Suppression.Induced : {A B C : ℕ} →
+  {Y : Type} →
+    [inst : TopologicalSpace Y] →
+      {m : ↑(GridGenus.Top.gridLines A B C) → Y} → IsEmbedding m → [T2Space Y] → GridGenus.Rotation A B C → Prop :=
+fun {A B C} {Y} [TopologicalSpace Y] {m} hm [T2Space Y] R =>
+  ∃ L K es f,
+    ∃ (c : GridGenus.Top.Code L f),
+      ∃ t,
+        L = K ++ GridGenus.Thin.slots es ∧
+          ∃ (hs : K ⊆ L) (hn : K.Nodup) (rev : ∀ d ∈ K, Prod.swap d ∈ K) (h :
+            range m = GridGenus.Top.Ribbon.draw t (GridGenus.Top.Code.retained K)),
+            GridGenus.Top.Suppression.Reads ⋯
+              (((c.onGraph t hs hn rev).trans (Homeomorph.setCongr ⋯)).trans hm.toHomeomorph.symm) R
+GridGenus.Top.Suppression.recover_embedding {A B C : ℕ} (ha : 2 ≤ A) (hb : 2 ≤ B) (hc : 2 ≤ C) {Y : Type}
+  [TopologicalSpace Y] {k : ℕ} {m : ↑(GridGenus.Top.gridLines A B C) → Y} (hm : IsEmbedding m) [T2Space Y]
+  (hg : GridGenus.Top.Polygon.HasGenus Y k) :
+  ∃ R fs j,
+    GridGenus.Top.Suppression.Induced hm R ∧
+      GridGenus.Faces R fs ∧
+        2 * j + A * B * C + fs.length = 2 + GridGenus.edges A B C ∧ GridGenus.genus A B C ≤ j ∧ j ≤ k
+GridGenus.Top.grid_end_to_end (A B C : ℕ) (ha : 2 ≤ A) (hb : 2 ≤ B) (hc : 2 ≤ C) :
+  4 * ↑(GridGenus.genus A B C) = GridGenus.fourGenus A B C ∧
+    (∃ m, IsEmbedding m) ∧
+      (∀ {Y : Type} [inst : TopologicalSpace Y] {k : ℕ},
+          Nonempty (Y ≃ₜ GridGenus.Top.Polygon.Surface k) →
+            ∀ (m : ↑(GridGenus.Top.gridLines A B C) → Y), IsEmbedding m → GridGenus.genus A B C ≤ k) ∧
+        ∀ {Y : Type} [inst : TopologicalSpace Y],
+          Nonempty (Y ≃ₜ GridGenus.Top.Polygon.Surface (GridGenus.genus A B C)) →
+            ∀ (m : ↑(GridGenus.Top.gridLines A B C) → Y),
+              IsEmbedding m → GridGenus.Top.Cellular (range m) ∧ GridGenus.Top.DiskCuts (range m)
+def GridGenus.Top.attainableGenera : ℕ → ℕ → ℕ → Set ℕ :=
+fun A B C => {k | ∃ m, IsEmbedding m}
+def GridGenus.Top.MillichapSalinas.gamma : ℕ → ℕ → ℕ → ℕ :=
+fun x y z => sInf (GridGenus.Top.attainableGenera (x + 1) (y + 1) (z + 1))
+GridGenus.Top.MillichapSalinas.least {x y z : ℕ} (hx : 1 ≤ x) (hy : 1 ≤ y) (hz : 1 ≤ z) :
+  IsLeast (GridGenus.Top.attainableGenera (x + 1) (y + 1) (z + 1)) (GridGenus.Top.MillichapSalinas.gamma x y z)
+GridGenus.Top.MillichapSalinas.conjecture_one {x y z : ℕ} (hx : 1 ≤ x) (hy : 1 ≤ y) (hz : 1 ≤ z) :
+  (x % 2 = 1 →
+      y % 2 = 1 →
+        z % 2 = 0 →
+          GridGenus.Top.MillichapSalinas.gamma x y z =
+            GridGenus.Top.MillichapSalinas.gamma x y (z - 1) + (x + 1) * (y + 1) / 4 - 1) ∧
+    (x % 2 = 1 →
+        y % 2 = 0 →
+          z % 2 = 0 →
+            GridGenus.Top.MillichapSalinas.gamma x y z =
+              GridGenus.Top.MillichapSalinas.gamma x (y - 1) (z - 1) + (x + 1) * (y + z) / 4 - 1) ∧
+      (x % 2 = 0 →
+        y % 2 = 0 →
+          z % 2 = 0 →
+            GridGenus.Top.MillichapSalinas.gamma x y z =
+              GridGenus.Top.MillichapSalinas.gamma (x - 1) (y - 1) (z - 1) + (x * y + x * z + y * z) / 4 - 1)
+GridGenus.Top.MillichapSalinas.all_orders {x y z : ℕ} (hx : 1 ≤ x) (hy : 1 ≤ y) (hz : 1 ≤ z)
+  (someEven : x % 2 = 0 ∨ y % 2 = 0 ∨ z % 2 = 0) :
+  (4 * GridGenus.Top.MillichapSalinas.gamma x y z +
+      if y % 2 = 1 ∧ z % 2 = 1 then x
+      else if x % 2 = 1 ∧ z % 2 = 1 then y else if x % 2 = 1 ∧ y % 2 = 1 then z else 0) =
+    x * y * z
+'GridGenus.Top.Suppression.branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridGenus.Top.Suppression.chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridGenus.Top.Suppression.Chain.faces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridGenus.Top.Suppression.Chain.counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridGenus.Top.Suppression.suppress_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridGenus.Top.Suppression.suppress_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridGenus.Top.Suppression.restriction_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridGenus.Top.Suppression.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridGenus.Top.Suppression.recover_embedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridGenus.Top.grid_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridGenus.Top.grid_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridGenus.Top.grid_least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridGenus.Top.grid_minimum_cellular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridGenus.Top.grid_end_to_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridGenus.Top.MillichapSalinas.evaluate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridGenus.Top.MillichapSalinas.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridGenus.Top.MillichapSalinas.one_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridGenus.Top.MillichapSalinas.two_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridGenus.Top.MillichapSalinas.three_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridGenus.Top.MillichapSalinas.conjecture_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridGenus.Top.MillichapSalinas.axes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridGenus.Top.MillichapSalinas.all_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+GridGenus.Top.MillichapSalinas.sharp (x y z : ℕ) (hx : 1 ≤ x) (hy : 1 ≤ y) (hz : 1 ≤ z)
+  (even : x % 2 = 0 ∨ y % 2 = 0 ∨ z % 2 = 0) :
+  IsLeast
+    {k : ℕ |
+      ∃ (m : ↑(GridGenus.Top.gridLines (x + 1) (y + 1) (z + 1)) → GridGenus.Top.Polygon.Surface k),
+        Continuous m ∧ Injective m}
+    ((x * y * z -
+        if y % 2 = 1 ∧ z % 2 = 1 then x
+        else if x % 2 = 1 ∧ z % 2 = 1 then y else if x % 2 = 1 ∧ y % 2 = 1 then z else 0) /
+      4)
+GridGenus.Top.MillichapSalinas.optimal {x y z k : ℕ} (hx : 1 ≤ x) (hy : 1 ≤ y) (hz : 1 ≤ z)
+  (even : x % 2 = 0 ∨ y % 2 = 0 ∨ z % 2 = 0)
+  (value :
+    (4 * k +
+        if y % 2 = 1 ∧ z % 2 = 1 then x
+        else if x % 2 = 1 ∧ z % 2 = 1 then y else if x % 2 = 1 ∧ y % 2 = 1 then z else 0) =
+      x * y * z)
+  {Y : Type} [TopologicalSpace Y] (hg : Nonempty (Y ≃ₜ GridGenus.Top.Polygon.Surface k))
+  (m : ↑(GridGenus.Top.gridLines (x + 1) (y + 1) (z + 1)) → Y) (hm : Continuous m) (hi : Injective m) :
+  GridGenus.Top.Cellular (range m) ∧
+    GridGenus.Top.DiskCuts (range m) ∧
+      ∀ {Z : Type} [inst : TopologicalSpace Z] {j : ℕ},
+        Nonempty (Z ≃ₜ GridGenus.Top.Polygon.Surface j) →
+          ∀ (f : ↑(GridGenus.Top.gridLines (x + 1) (y + 1) (z + 1)) → Z), Continuous f → Injective f → k ≤ j
+'GridGenus.Top.MillichapSalinas.continuous_embedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridGenus.Top.MillichapSalinas.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridGenus.Top.MillichapSalinas.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]

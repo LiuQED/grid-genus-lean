@@ -1,0 +1,67 @@
+Reference declaration checks against the 4.19.0 sources
+
+classify/JordanRim.lean  SquareRim  ->  src/BoundaryStatement.lean:7
+IDENTICAL  SHA256 1e82ef839bf94064a33d35d287d4a553cbce4de1c086a7024f74fe35389f1423
+
+classify/JordanRim.lean  PlaneSchoenflies  ->  src/BoundaryStatement.lean:11
+IDENTICAL  SHA256 0d7d074671095a7a7ec638a8563e6974379691a3bfffed39a733eafa00aca5e5
+
+classify/Classification.lean  InsertLinear  ->  src/Local05.lean:1287
+IDENTICAL  SHA256 097c37932753d1f58478ceac58aa236c0ddef35e7de85f599f937430684bad0d
+
+bridge/Bridge.lean  ArcNetwork  ->  src/Local02.lean:2413
+RENAMED ONLY: PartialHomeomorph -> OpenPartialHomeomorph  SHA256 7f28a86a673b315c26c5c8af82f21bbfacb9981ad36a87e1bf0f171fb2e3744f
+
+bridge/Bridge.lean  FiniteGraphImage  ->  src/Local02.lean:2406
+IDENTICAL  SHA256 232db9c01d936aff498202f60cdaf6e30955c710e3f934e561d1cb9c045733da
+
+bridge/Bridge.lean  ClassicalMinimum  ->  src/Local02.lean:2435
+IDENTICAL  SHA256 52e68276c0788555c4d29e84899c4909827564d888658f8a139aafa30630e5e8
+
+bridge/Bridge.lean  RelativeTriangulation  ->  src/Local02.lean:2441
+IDENTICAL  SHA256 1f42ccf3cb21132d16572e9e16f9b9bfd5d31046bf81e22905aaf8f8eee1ff03
+
+bridge/Bridge.lean  PolygonClassification  ->  src/Local02.lean:2447
+IDENTICAL  SHA256 004b6f16066879559d50da4ee01ca15e5c1405cca0f2ab63e6c2e206457a485d
+
+bridge/Bridge.lean  YoungsStatement  ->  src/Local02.lean:2479
+IDENTICAL  SHA256 53fc5c0c4923375ba1e0124e4dbd51aeb2b56d207dbcc8356f5fd347a24bf20f
+
+bridge/AllGraphs.lean  FullYoungsStatement  ->  src/Local02.lean:2724
+IDENTICAL  SHA256 3855bea418c53de26f1a6f4dd00fceba73b7981d366ef4f14e2496fbb55e3c8f
+
+bridge/Subcomplex.lean  Compatible  ->  src/Local02.lean:1840
+IDENTICAL  SHA256 a68c72c0f7134a66fb6e6c7a59273b1a5f9dfcda5d5b04bc27acf3a206280347
+
+topology/Correspondence.lean  Cellular  ->  src/Correspondence.lean:13
+IDENTICAL  SHA256 99378a96564a9cdad5b72b5d414b7b68be7b3e54e96295177e59b383ec605a8c
+
+bridge/PolygonGenus.lean  HasGenus  ->  src/Local01.lean:3364
+IDENTICAL  SHA256 dbc262d20c0d6684b96a565a4dd1a627c0eb33d84c372d55cc119c67bbd085e1
+
+bridge/PolygonGenus.lean  Surface  ->  src/Local01.lean:3256
+IDENTICAL  SHA256 c72e9773ee106d58e5638e627571a4001918e1c8f56f37cd68139afe61429adb
+
+topology/OpenDisk.lean  Plane  ->  src/OpenDisk.lean:12
+IDENTICAL  SHA256 7e4c0be5cd0a36a4809ab0d19be081e62bcb03441797329aae8024a310e5e7bd
+
+topology/OpenDisk.lean  roundDisk  ->  src/OpenDisk.lean:71
+IDENTICAL  SHA256 e8bdabfdf62d13442e9e7ea1a1daa75a8c816cce19a04092533bcfb771e6734e
+
+topology/Skeleton.lean  Space  ->  src/Skeleton.lean:27
+IDENTICAL  SHA256 acfd670edc19dd99b9d3c6c325097c5f8b49357dcaf19d4715df49ded1408fce
+
+topology/Skeleton.lean  glue  ->  src/Skeleton.lean:24
+IDENTICAL  SHA256 42b2d39ab12e21e50c9009567143f48d71f97df26b215faf78a6b4e6c5a740dc
+
+topology/Skeleton.lean  join  ->  src/Skeleton.lean:20
+IDENTICAL  SHA256 c3372354e0876a443b389a8c06ec0e05510b8abe84b3a1da1b833d4317916749
+
+bridge/CutSelection.lean  DiskCuts  ->  src/Local02.lean:388
+IDENTICAL  SHA256 f1859138846fee17e88bb8deccd2573f029fb9fe9c8b5db6926d9580c10dd224
+
+Verified source assembly against original modules
+Local modules: 173. Upstream modules: 128. Compiled modules: 122.
+Upstream commit: 05a43d29cde026618777db3d4e4316204ccca237
+Schoenflies proof bodies match the upstream sources after removing imports.
+The local groups match the 4.32.2 port after regrouping imports and closing sections.

@@ -1,0 +1,7 @@
+# Preserve the exact bytes of pinned Lean sources and verification records.
+* -text
+*.pdf binary
+grid432/src/JordanBatch*.lean linguist-vendored
+grid432/src/Schoenflies/** linguist-vendored
+grid432/records/** linguist-generated
+verification/** linguist-generated
