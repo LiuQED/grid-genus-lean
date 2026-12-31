@@ -36,7 +36,7 @@ The theorem concerns equality in the bounds. The Lean upper bound uses an explic
 Use [elan](https://github.com/leanprover/elan), Git and Python 3.10 or later. The [toolchain](grid432/lean-toolchain) and [dependency manifest](grid432/lake-manifest.json) pin Lean and Mathlib. Allow several GB for dependencies. Run the following commands in a fresh directory.
 
 ```sh
-git clone https://github.com/hajimi-manbo/grid-genus-lean.git
+git clone https://github.com/LiuQED/grid-genus-lean.git
 cd grid-genus-lean/grid432
 lake exe cache get
 lake env python ../check.py
@@ -54,7 +54,7 @@ The [clean build](verification/build.log) used fresh Windows x64 toolchain and d
 - [Kernel replay](grid432/Replay.lean) covered 14,139 safe declarations, including generated declarations. Lean.Replay excluded 16 compiler support declarations. Six [dependency traversals](grid432/records/kernel.txt) found only `propext`, `Classical.choice` and `Quot.sound`.
 - [Supplementary checks](verification/IndependentCheck.txt) restate the theorem using explicit coordinates and polygon side indices. They reuse the project's boundary parametrization and proofs. The [two-layer counterexample](verification/ThinWitness.txt) is a separate Lean certificate.
 
-These checks rely on Lean and its imported libraries. Review of the mathematical interpretation, including the exact formal statement and prior literature, is welcome. Please open an [issue](https://github.com/hajimi-manbo/grid-genus-lean/issues) with a precise statement, file and line, or a reproducible failure.
+These checks rely on Lean and its imported libraries. Review of the mathematical interpretation, including the exact formal statement and prior literature, is welcome. Please open an [issue](https://github.com/LiuQED/grid-genus-lean/issues) with a precise statement, file and line, or a reproducible failure.
 
 ## Provenance and citation
 
@@ -62,4 +62,4 @@ An OpenAI Codex assistant selected the problem, developed the argument, wrote th
 
 The Jordan–Schönflies development is by [Álvaro Begué](https://github.com/alonamaloh/schoenflies-lean/tree/05a43d29cde026618777db3d4e4316204ccca237). See the [attribution and modifications](grid432/NOTICE.md), [upstream Apache 2.0 license](grid432/LICENSE) and [source comparison](verification/upstream.log). The included upstream license applies to the vendored work. No additional blanket license is granted for the paper or the new project code.
 
-To reference the work, cite *Odd lines and the orientable genus of three-dimensional grids*, public research draft, 31 December 2026, [repository snapshot `draft-1`](https://github.com/hajimi-manbo/grid-genus-lean/tree/draft-1). Please include the commit identifier used for your checks.
+To reference the work, cite *Odd lines and the orientable genus of three-dimensional grids*, public research draft, 31 December 2026, [repository snapshot `draft-1`](https://github.com/LiuQED/grid-genus-lean/tree/draft-1). Please include the commit identifier used for your checks.
